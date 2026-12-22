@@ -25,6 +25,14 @@ Data contract: see `SPEC.md`. Rebuild check: every id referenced by a card must 
 ## Credits
 Coastlines and borders: Natural Earth. Language locations: Hammarström, Forkel, Haspelmath & Bank, *Glottolog 5.4* (CC-BY-4.0). Historical content: see `data/sources.json`. Built by Claude for Ejak (UCL Bartlett), November 2026.
 
+## How to cite
+This map is part of Reza Arlianda's doctoral research at The Bartlett School of Architecture, University College London. If you use or build on it, please cite:
+
+> Arlianda, R. (2026). *Visualisation of Indonesian History* [Interactive web map]. Part of doctoral research, The Bartlett School of Architecture, University College London. https://sambeltempoyak.github.io/visualisation-of-indonesian-history/
+
+## Licence
+You are welcome to build on this project. The code is under the [MIT License](LICENSE), and the original writing and curated content is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Data, maps and libraries made by others keep their own terms: see [LICENSE-CONTENT.md](LICENSE-CONTENT.md) for what covers what.
+
 ## v2 notes
 - Static, no build: `python3 -m http.server`, open `index.html`. `?mocktiles` draws offline stand-in tiles for development.
 - Vendored in `vendor/`: Leaflet 1.9.4, Leaflet-Geoman 2.20.8, Turf 7.4.0, shpjs 6.2.0, togeojson 7.1.4, esri-leaflet 3.0.19, leaflet.heat 1.0.1, leaflet.markercluster 1.5.3, topojson-client.

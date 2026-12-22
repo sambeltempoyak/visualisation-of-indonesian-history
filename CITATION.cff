@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use or build on this project, please cite it as below."
+title: "Visualisation of Indonesian History"
+type: software
+authors:
+  - family-names: Arlianda
+    given-names: Reza
+    affiliation: "The Bartlett School of Architecture, University College London"
+date-released: 2026-11-22
+url: "https://sambeltempoyak.github.io/visualisation-of-indonesian-history/"
+repository-code: "https://github.com/sambeltempoyak/visualisation-of-indonesian-history"
+license: MIT
+abstract: "An interactive web map of the historical trajectories of indigenous peoples in Indonesia and Southeast Asia. Part of doctoral research at The Bartlett School of Architecture, University College London. Code is under MIT and original content under CC BY 4.0; see LICENSE-CONTENT.md."
+keywords:
+  - Indonesia
+  - indigenous peoples
+  - history
+  - interactive map
+preferred-citation:
+  type: website
+  title: "Visualisation of Indonesian History [Interactive web map]"
+  authors:
+    - family-names: Arlianda
+      given-names: Reza
+      affiliation: "The Bartlett School of Architecture, University College London"
+  year: 2026
+  url: "https://sambeltempoyak.github.io/visualisation-of-indonesian-history/"
+  notes: "Part of doctoral research, The Bartlett School of Architecture, University College London"
