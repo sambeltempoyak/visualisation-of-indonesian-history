@@ -1,18 +1,20 @@
 # What each licence covers
 
-## 1. Code: MIT
-The project's own code (HTML, CSS, JavaScript and the scripts in `tools/`) is under the MIT License. See `LICENSE`.
+This project is free to use, share and build on for non-commercial purposes, with credit. For commercial use, please ask Reza Arlianda first.
 
-## 2. Writing and curated content: CC BY 4.0
+## 1. Code: PolyForm Noncommercial 1.0.0
+The project's own code (HTML, CSS, JavaScript and the scripts in `tools/`) is under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). See `LICENSE.md`. If you pass the code on, keep the "Required Notice" lines at the top of that file.
+
+## 2. Writing and curated content: CC BY-NC 4.0
 © 2026 Reza Arlianda. The project's own writing and curated content is under the
-[Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/)
-([legal text](https://creativecommons.org/licenses/by/4.0/legalcode)):
+[Creative Commons Attribution-NonCommercial 4.0 International licence](https://creativecommons.org/licenses/by-nc/4.0/)
+([legal text](https://creativecommons.org/licenses/by-nc/4.0/legalcode)):
 
 - the stories in `stories/` and `data/stories/`
 - the event cards, routes, eras, peoples' summaries and notes in `data/`
 - the documentation
 
-You may share and adapt it, for any purpose, if you give credit, link to the licence and say what you changed.
+You may share and adapt it, for non-commercial purposes, if you give credit, link to the licence and say what you changed.
 Please credit it with the citation in `README.md` or `CITATION.cff`.
 
 ## 3. Other people's work: not covered by the licences above

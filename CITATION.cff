@@ -9,8 +9,8 @@ authors:
 date-released: 2026-11-22
 url: "https://sambeltempoyak.github.io/visualisation-of-indonesian-history/"
 repository-code: "https://github.com/sambeltempoyak/visualisation-of-indonesian-history"
-license: MIT
-abstract: "An interactive web map of the historical trajectories of indigenous peoples in Indonesia and Southeast Asia. Part of doctoral research at The Bartlett School of Architecture, University College London. Code is under MIT and original content under CC BY 4.0; see LICENSE-CONTENT.md."
+license: PolyForm-Noncommercial-1.0.0
+abstract: "An interactive web map of the historical trajectories of indigenous peoples in Indonesia and Southeast Asia. Part of doctoral research at The Bartlett School of Architecture, University College London. Free for non-commercial use: code under PolyForm Noncommercial 1.0.0, original content under CC BY-NC 4.0; see LICENSE-CONTENT.md."
 keywords:
   - Indonesia
   - indigenous peoples

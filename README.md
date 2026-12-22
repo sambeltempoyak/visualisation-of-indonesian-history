@@ -31,7 +31,7 @@ This map is part of Reza Arlianda's doctoral research at The Bartlett School of 
 > Arlianda, R. (2026). *Visualisation of Indonesian History* [Interactive web map]. Part of doctoral research, The Bartlett School of Architecture, University College London. https://sambeltempoyak.github.io/visualisation-of-indonesian-history/
 
 ## Licence
-You are welcome to build on this project. The code is under the [MIT License](LICENSE), and the original writing and curated content is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Data, maps and libraries made by others keep their own terms: see [LICENSE-CONTENT.md](LICENSE-CONTENT.md) for what covers what.
+You are welcome to build on this project for non-commercial purposes, with credit. The code is under the [PolyForm Noncommercial License 1.0.0](LICENSE.md), and the original writing and curated content is under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). For commercial use, please ask first. Data, maps and libraries made by others keep their own terms: see [LICENSE-CONTENT.md](LICENSE-CONTENT.md) for what covers what.
 
 ## v2 notes
 - Static, no build: `python3 -m http.server`, open `index.html`. `?mocktiles` draws offline stand-in tiles for development.
