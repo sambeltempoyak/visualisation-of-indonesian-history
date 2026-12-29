@@ -76,6 +76,8 @@ S("pollock2006","book","Pollock, Sheldon",2006,"The Language of the Gods in the 
   publisher="University of California Press, Berkeley", isbn="9780520245006", note="The 'Sanskrit cosmopolis' (c. 300–1300 CE) reaching from Afghanistan to Java.")
 S("manguin2004","chapter","Manguin, Pierre-Yves",2004,"The archaeology of early maritime polities of Southeast Asia","Southeast Asia: From Prehistory to History (ed. I. Glover & P. Bellwood)",
   publisher="RoutledgeCurzon, London", pages="282–313")
+S("miksic2004","chapter","Miksic, John N.",2004,"The classical cultures of Indonesia","Southeast Asia: From Prehistory to History (ed. I. Glover & P. Bellwood)",
+  publisher="RoutledgeCurzon, London", pages="234–256")
 S("bellina2004","chapter","Bellina, Bérénice; Glover, Ian",2004,"The archaeology of early contact with India and the Mediterranean world, from the fourth century BC to the fourth century AD","Southeast Asia: From Prehistory to History (ed. I. Glover & P. Bellwood)",
   publisher="RoutledgeCurzon, London", pages="68–88", note="Ban Don Ta Phet, Khao Sam Kaeo: Indian beads and craftsmen by the 4th c. BCE.")
 S("hall2011","book","Hall, Kenneth R.",2011,"A History of Early Southeast Asia: Maritime Trade and Societal Development, 100–1500","Rowman & Littlefield",
@@ -274,7 +276,7 @@ S("sager2008","thesis","Sager, Steven",2008,"The Sky is our Roof, the Earth our 
 S("king1993","book","King, Victor T.",1993,"The Peoples of Borneo","Blackwell",
   publisher="Blackwell, Oxford", isbn="0631172289")
 S("hoskins1993","book","Hoskins, Janet",1993,"The Play of Time: Kodi Perspectives on Calendars, History, and Exchange","University of California Press",
-  publisher="University of California Press, Berkeley", oa=True, url="https://publishing.cdlib.org/ucpressebooks/view?docId=ft4199n900", isbn="0520080068")
+  publisher="University of California Press, Berkeley", oa=True, url="https://publishing.cdlib.org/ucpressebooks/view?docId=ft0x0n99tc", isbn="0520080068")
 S("keane1997","book","Keane, Webb",1997,"Signs of Recognition: Powers and Hazards of Representation in an Indonesian Society","University of California Press",
   publisher="University of California Press, Berkeley", isbn="0520204751", note="Anakalang, Sumba.")
 S("vel2008","book","Vel, Jacqueline",2008,"Uma Politics: An Ethnography of Democratization in West Sumba, Indonesia, 1986–2006","KITLV Press",

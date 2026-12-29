@@ -169,7 +169,7 @@ E("muara-jambi",650,1300,"indic","buddhist","Muara Jambi, Batang Hari river",-1.
  "Muara Jambi: a Buddhist landscape on the Batang Hari",
  "The brick temple complex at Muara Jambi, spread along the Batang Hari river, is one of Southeast Asia's largest Buddhist sites, active roughly from the 7th to 13th centuries.",
  "Upriver, in the forests of the Batang Hari basin, lived the forest peoples whose descendants include today's Orang Rimba — the river linked court, port and forest products such as resins and rattan.",
- ["miksic2017","manguin2004"], [4,12], peoples=["orang-rimba","malay"])
+ ["miksic2004","miksic2017","manguin2004"], [4,12], peoples=["orang-rimba","malay"])
 E("borobudur",780,830,"indic","buddhist","Borobudur, Kedu Plain",-7.61,110.20,
  "Borobudur and the Śailendra",
  "The Mahāyāna monument of Borobudur was built around 780–830 under the Śailendra dynasty, a three-dimensional maṇḍala with over 2,600 relief panels.",
