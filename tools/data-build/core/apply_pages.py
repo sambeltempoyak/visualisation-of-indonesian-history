@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parents[2] / 'data'
 CHECKS = {'seen', 'index', 'chapter', 'query'}
-PAGES = re.compile(r'^(vol\. \d+, )?\d+(–\d+)?(, \d+(–\d+)?)*$')
+PAGES = re.compile(r'^(vol\. \d+, )?(\d+|[ivxl]+)(–(\d+|[ivxl]+))?(, (\d+|[ivxl]+)(–(\d+|[ivxl]+))?)*$')
 
 events = json.loads((DATA / 'events.json').read_text(encoding='utf8'))
 sources = {s['id'] for s in json.loads((DATA / 'sources.json').read_text(encoding='utf8'))}

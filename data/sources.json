@@ -2218,5 +2218,19 @@
   "publisher": "Leyden Museum",
   "url": "https://archive.org/details/biostor-98244",
   "note": "Contemporary museum report: H. ten Kate the first to send zoological collections from Sumba (p. 196); shipped Sept and Nov 1891."
+ },
+ {
+  "id": "vollenhoven2023",
+  "type": "primary",
+  "authors": "Vollenhoven, Cornelis van",
+  "year": 2023,
+  "title": "Van Vollenhoven on Indonesian Adat Law (ed. J. F. Holleman)",
+  "container": "Brill",
+  "peer_reviewed": false,
+  "open_access": false,
+  "publisher": "Brill, Leiden",
+  "doi": "10.1163/9789004649705",
+  "library": "mendeley",
+  "note": "Reissue of the 1981 English selection from Het Adatrecht van Nederlandsch-Indië (1918, 1931). The nineteen law areas are listed on p. 44."
  }
 ]
