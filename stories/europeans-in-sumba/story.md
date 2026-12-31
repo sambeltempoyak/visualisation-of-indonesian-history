@@ -361,7 +361,7 @@ flows: []
 sources:
   - adams1970: "pp. 81-82"
   - forth1981: "pp. V, 20"
-  - needham1987
+  - needham1987: "p. vii"
 ```
 After independence, foreign anthropologists came back. Marie Jeanne Adams spent two years in East Sumba, working in Kapunduk on the north coast. Gregory Forth reached Waingapu on 10 January 1975 and lived in Rindi from 7 February 1975 to 21 December 1976, on a grant held by Rodney Needham. Needham's own book on Mamboru, published in 1987, returned to the domain whose people had hailed the VOC ships in 1677.
 
