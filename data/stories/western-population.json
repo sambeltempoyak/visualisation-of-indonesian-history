@@ -120,9 +120,9 @@
     },
     {
      "id": "taylor2009",
-     "pages": "publisher description only",
+     "pages": "pp. 3–32 (chapter 1; book not read)",
      "tier": "peer-reviewed",
-     "cite": "Taylor 2009, publisher description only"
+     "cite": "Taylor 2009, pp. 3–32 (chapter 1; book not read)"
     }
    ],
    "evidence": "peer-reviewed"
@@ -256,9 +256,9 @@
    "sources": [
     {
      "id": "taylor2009",
-     "pages": "publisher description only",
+     "pages": "pp. 33–77 (chapters 2–3; book not read)",
      "tier": "peer-reviewed",
-     "cite": "Taylor 2009, publisher description only"
+     "cite": "Taylor 2009, pp. 33–77 (chapters 2–3; book not read)"
     },
     {
      "id": "bosma2008",
@@ -509,9 +509,9 @@
    "sources": [
     {
      "id": "locher2000",
-     "pages": "Introduction, 'Historical Context' (unpaged)",
+     "pages": "p. 18",
      "tier": "peer-reviewed",
-     "cite": "Locher-Scholten 2000, Introduction, 'Historical Context' (unpaged)"
+     "cite": "Locher-Scholten 2000, p. 18"
     },
     {
      "id": "pelzer1978",
@@ -639,9 +639,9 @@
     },
     {
      "id": "stoler1985",
-     "pages": "whole book (not read; context only)",
+     "pages": "pp. 15–16",
      "tier": "peer-reviewed",
-     "cite": "Stoler 1985, whole book (not read; context only)"
+     "cite": "Stoler 1985, pp. 15–16"
     }
    ],
    "evidence": "peer-reviewed"
@@ -739,9 +739,9 @@
    "sources": [
     {
      "id": "locher2000",
-     "pages": "Introduction, note 27 (unpaged); a later passage at p. 86",
+     "pages": "pp. 19, 86",
      "tier": "peer-reviewed",
-     "cite": "Locher-Scholten 2000, Introduction, note 27 (unpaged); a later passage at p. 86"
+     "cite": "Locher-Scholten 2000, pp. 19, 86"
     },
     {
      "id": "bosma2012",
@@ -876,9 +876,9 @@
    "sources": [
     {
      "id": "locher2000",
-     "pages": "Introduction, 'Historical Context' (unpaged)",
+     "pages": "p. 86",
      "tier": "peer-reviewed",
-     "cite": "Locher-Scholten 2000, Introduction, 'Historical Context' (unpaged)"
+     "cite": "Locher-Scholten 2000, p. 86"
     },
     {
      "id": "castles1967",

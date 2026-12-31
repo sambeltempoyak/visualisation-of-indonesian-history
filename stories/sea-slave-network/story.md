@@ -235,7 +235,7 @@ flows:
   - { kind: trade, from: [121.0, 6.05], to: [118.0, 20.0], via: [[119.5, 12.0]], label: "Pearls, trepang, to China", weight: 2 }
 sources:
   - warren1981: "whole book"
-  - warren2002: "whole book"
+  - warren2002: "pp. 56, 406, 413–414"
   - bosma2020: "p. 110"
   - sutherland2004: "pp. 133–157 (abstract only)"
 evidence: contested

@@ -19,7 +19,7 @@ An interactive, Civilization-VI-style hex map of Island and Mainland Southeast A
   "summary":"1–2 sentences", "detail":"1–3 paragraphs separated by \n\n",
   "certainty":"established|debated|estimate", "debate":"optional text describing competing views",
   "peoples":["amis","tagalog"], "routes":["route-id"], "related":["event-id"],
-  "sources":[{"id":"bellwood2007","pages":"201–223","note":"optional what this source supports"}],
+  "sources":[{"id":"bellwood2007","pages":"201–223","check":"seen|index|chapter|query","note":"optional what this source supports"}],
   "q":[2]   // which of the user's 16 questions this card answers (for the "Questions" guided tour)
 }
 ```

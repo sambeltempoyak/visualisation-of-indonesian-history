@@ -76,6 +76,8 @@ S("pollock2006","book","Pollock, Sheldon",2006,"The Language of the Gods in the 
   publisher="University of California Press, Berkeley", isbn="9780520245006", note="The 'Sanskrit cosmopolis' (c. 300–1300 CE) reaching from Afghanistan to Java.")
 S("manguin2004","chapter","Manguin, Pierre-Yves",2004,"The archaeology of early maritime polities of Southeast Asia","Southeast Asia: From Prehistory to History (ed. I. Glover & P. Bellwood)",
   publisher="RoutledgeCurzon, London", pages="282–313")
+S("miksic2004","chapter","Miksic, John N.",2004,"The classical cultures of Indonesia","Southeast Asia: From Prehistory to History (ed. I. Glover & P. Bellwood)",
+  publisher="RoutledgeCurzon, London", pages="234–256")
 S("bellina2004","chapter","Bellina, Bérénice; Glover, Ian",2004,"The archaeology of early contact with India and the Mediterranean world, from the fourth century BC to the fourth century AD","Southeast Asia: From Prehistory to History (ed. I. Glover & P. Bellwood)",
   publisher="RoutledgeCurzon, London", pages="68–88", note="Ban Don Ta Phet, Khao Sam Kaeo: Indian beads and craftsmen by the 4th c. BCE.")
 S("hall2011","book","Hall, Kenneth R.",2011,"A History of Early Southeast Asia: Maritime Trade and Societal Development, 100–1500","Rowman & Littlefield",
@@ -114,8 +116,8 @@ S("ricklefs2008","book","Ricklefs, M. C.",2008,"A History of Modern Indonesia si
   publisher="Palgrave Macmillan, Basingstoke", isbn="9780230546851")
 S("andaya2015","book","Andaya, Barbara Watson; Andaya, Leonard Y.",2015,"A History of Early Modern Southeast Asia, 1400–1830","Cambridge University Press",
   publisher="Cambridge University Press, Cambridge", isbn="9780521889926")
-S("andaya2017","book","Andaya, Barbara Watson; Andaya, Leonard Y.",2017,"A History of Malaysia (3rd ed.)","Palgrave",
-  publisher="Palgrave, London", isbn="9781137605146")
+S("andaya2001","book","Andaya, Barbara Watson; Andaya, Leonard Y.",2001,"A History of Malaysia (2nd ed.)","University of Hawai‘i Press",
+  publisher="University of Hawai‘i Press, Honolulu", isbn="9780824824259")
 S("andaya1993","book","Andaya, Leonard Y.",1993,"The World of Maluku: Eastern Indonesia in the Early Modern Period","University of Hawai‘i Press",
   publisher="University of Hawai‘i Press, Honolulu", isbn="0824814908")
 S("andaya2008","book","Andaya, Leonard Y.",2008,"Leaves of the Same Tree: Trade and Ethnicity in the Straits of Melaka","University of Hawai‘i Press",
@@ -136,6 +138,8 @@ S("macknight1976","book","Macknight, C. C.",1976,"The Voyage to Marege': Macassa
 # ---------- Slavery ----------
 S("vink2003","journal","Vink, Markus",2003,"\"The World's Oldest Trade\": Dutch slavery and slave trade in the Indian Ocean in the seventeenth century","Journal of World History",
   volume="14", issue="2", pages="131–177", doi="10.1353/jwh.2003.0026")
+S("turnbull1989","book","Turnbull, C. M.",1989,"A History of Malaysia, Singapore and Brunei","Allen & Unwin",
+  publisher="Allen & Unwin, Sydney", isbn="9780043640258")
 S("warren1981","book","Warren, James Francis",1981,"The Sulu Zone, 1768–1898: The Dynamics of External Trade, Slavery, and Ethnicity in the Transformation of a Southeast Asian Maritime State","Singapore University Press",
   publisher="Singapore University Press, Singapore", note="Iranun and Balangingi raiding supplied slaves for the Sulu sultanate's trade with China.")
 S("sutherland1983","chapter","Sutherland, Heather",1983,"Slavery and the slave trade in South Sulawesi, 1660s–1800s","Slavery, Bondage and Dependency in Southeast Asia (ed. A. Reid)",
@@ -154,8 +158,8 @@ S("kaartinen2010","book","Kaartinen, Timo",2010,"Songs of Travel, Stories of Pla
   publisher="Finnish Academy of Science and Letters, Helsinki", note="Banda Eli in the Kei Islands: descendants of Bandanese who fled the 1621 conquest.")
 
 # ---------- Europeans & colonial states ----------
-S("subrahmanyam2012","book","Subrahmanyam, Sanjay",2012,"The Portuguese Empire in Asia, 1500–1700: A Political and Economic History (2nd ed.)","Wiley-Blackwell",
-  publisher="Wiley-Blackwell, Chichester", isbn="9780470672914")
+S("subrahmanyam1993","book","Subrahmanyam, Sanjay",1993,"The Portuguese Empire in Asia, 1500–1700: A Political and Economic History","Longman",
+  publisher="Longman, London", isbn="0582050685")
 S("boxer1965","book","Boxer, C. R.",1965,"The Dutch Seaborne Empire, 1600–1800","Hutchinson",
   publisher="Hutchinson, London")
 S("gaastra2003","book","Gaastra, Femme S.",2003,"The Dutch East India Company: Expansion and Decline","Walburg Pers",
@@ -180,8 +184,10 @@ S("hagerdal2012","book","Hägerdal, Hans",2012,"Lords of the Land, Lords of the 
   publisher="KITLV Press, Leiden", oa=True, isbn="9789067183789")
 S("carey2007","book","Carey, Peter",2007,"The Power of Prophecy: Prince Dipanagara and the End of an Old Order in Java, 1785–1855","KITLV Press",
   publisher="KITLV Press, Leiden", isbn="9789067183031")
-S("broome2010","book","Broome, Richard",2010,"Aboriginal Australians: A History since 1788 (4th ed.)","Allen & Unwin",
-  publisher="Allen & Unwin, Sydney", isbn="9781742371726")
+S("macknight2013","chapter","Macknight, Campbell",2013,"Studying trepangers","Macassan History and Heritage: Journeys, Encounters and Influences (ed. M. Clark & S. K. May)",
+  oa=True, publisher="ANU E Press, Canberra", pages="19–39", doi="10.22459/MHH.06.2013.02")
+S("broome2002","book","Broome, Richard",2002,"Aboriginal Australians: Black Responses to White Dominance, 1788–2001 (3rd ed.)","Allen & Unwin",
+  publisher="Allen & Unwin, Crows Nest NSW", isbn="1865087556")
 S("ileto1979","book","Ileto, Reynaldo C.",1979,"Pasyon and Revolution: Popular Movements in the Philippines, 1840–1910","Ateneo de Manila University Press",
   publisher="Ateneo de Manila University Press, Quezon City")
 
@@ -274,7 +280,7 @@ S("sager2008","thesis","Sager, Steven",2008,"The Sky is our Roof, the Earth our 
 S("king1993","book","King, Victor T.",1993,"The Peoples of Borneo","Blackwell",
   publisher="Blackwell, Oxford", isbn="0631172289")
 S("hoskins1993","book","Hoskins, Janet",1993,"The Play of Time: Kodi Perspectives on Calendars, History, and Exchange","University of California Press",
-  publisher="University of California Press, Berkeley", oa=True, url="https://publishing.cdlib.org/ucpressebooks/view?docId=ft4199n900", isbn="0520080068")
+  publisher="University of California Press, Berkeley", oa=True, url="https://publishing.cdlib.org/ucpressebooks/view?docId=ft0x0n99tc", isbn="0520080068")
 S("keane1997","book","Keane, Webb",1997,"Signs of Recognition: Powers and Hazards of Representation in an Indonesian Society","University of California Press",
   publisher="University of California Press, Berkeley", isbn="0520204751", note="Anakalang, Sumba.")
 S("vel2008","book","Vel, Jacqueline",2008,"Uma Politics: An Ethnography of Democratization in West Sumba, Indonesia, 1986–2006","KITLV Press",
@@ -291,8 +297,8 @@ S("aman1999","web","Aliansi Masyarakat Adat Nusantara (AMAN)",1999,"About AMAN �
   pr=False, oa=True, url="https://aman.or.id/")
 S("vickers2013","book","Vickers, Adrian",2013,"A History of Modern Indonesia (2nd ed.)","Cambridge University Press",
   publisher="Cambridge University Press, Cambridge", isbn="9781107624450")
-S("vickers1989","book","Vickers, Adrian",1989,"Bali: A Paradise Created","Periplus",
-  publisher="Periplus, Ringwood Vic.", isbn="0945971281", note="Colonial and tourist construction of 'Bali'; puputan of 1906/1908.")
+S("vickers2012","book","Vickers, Adrian",2012,"Bali: A Paradise Created (2nd ed.)","Tuttle Publishing",
+  publisher="Tuttle Publishing, Tokyo and Rutland VT", isbn="9780804842600", note="Colonial and tourist construction of 'Bali'; puputan of 1906/1908.")
 S("picard1996","book","Picard, Michel",1996,"Bali: Cultural Tourism and Touristic Culture","Archipelago Press",
   publisher="Archipelago Press, Singapore", isbn="9813018941")
 S("glottolog2026","dataset","Hammarström, Harald; Forkel, Robert; Haspelmath, Martin; Bank, Sebastian",2026,"Glottolog 5.4","Max Planck Institute for Evolutionary Anthropology",

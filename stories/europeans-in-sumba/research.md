@@ -27,6 +27,6 @@ asiantextilestudies.com (Sumba parts 1–2) gives a detailed chronology citing D
 - Slide 15 (1904–1922): Wielenga's years on Sumba (1904–1921 per Bible Society pages) not stated in the slide. Kruyt's visit year not found (article: BKI 78, 1922). Onvlee 1973 cited without a page for the Kruyt mention.
 - Slide 16: Onvlee's arrival on Sumba was 1926 (Swellengrebel p. 184); exact month not in the pages read. Melolo residence is "at that time" around 1946–49 (Onvlee 1973 p. 119).
 - Slide 17: Nooteboom's fieldwork years not stated in his introduction; slide says 1930s. Find dates (KITLV obituary or Leiden dissertation records).
-- Slide 19: Adams's exact years not stated (two years, published from 1969). Needham's Mamboru fieldwork year not checked (book not read).
+- Slide 19: Adams's exact years not stated (two years, published from 1969). Needham stayed briefly in Mamboru in early 1955, after some months in Kodi (Needham 1987, p. vii).
 - Slide 20: Hoskins "began fieldwork in Kodi in 1979" (Hoskins 2002, page not recorded in Ejak's note); Kuipers first fieldwork 1978 (from a Language in Society review of Kuipers 1998, not the book); Keane "1980s" (review of Keane 1997); Geirnaert's years not found (Geirnaert-Martin 1992, The Woven Land of Laboya, CNWS Leiden). Lamboya kecamatan is used for Laboya.
 - Mangili, Kapunduk, Mamboro, Laoeli, Karuni coordinates are approximate.

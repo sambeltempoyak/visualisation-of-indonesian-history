@@ -286,7 +286,7 @@ flows:
 sources:
   - nooteboom1940: "pp. 4-5"
   - vel2008: "p. 37"
-  - onvlee1973
+  - onvlee1973: "p. 46"
 ```
 Nooteboom singles out D. K. Wielenga, a Reformed missionary who spoke the main language, rode across the whole island and wrote a grammar, a wordlist and many reports. In 1913 a contract between the missions gave Sumba to the Protestants and Flores to the Catholics. The missionary-ethnographer A. C. Kruyt spent only about six weeks on Sumba, mostly in the west and centre, but his article on the Sumbanese was still cited by Onvlee decades later.
 
@@ -361,7 +361,7 @@ flows: []
 sources:
   - adams1970: "pp. 81-82"
   - forth1981: "pp. V, 20"
-  - needham1987
+  - needham1987: "p. vii"
 ```
 After independence, foreign anthropologists came back. Marie Jeanne Adams spent two years in East Sumba, working in Kapunduk on the north coast. Gregory Forth reached Waingapu on 10 January 1975 and lived in Rindi from 7 February 1975 to 21 December 1976, on a grant held by Rodney Needham. Needham's own book on Mamboru, published in 1987, returned to the domain whose people had hailed the VOC ships in 1677.
 
@@ -383,9 +383,9 @@ places:
   - { name: Laboya, at: [-9.72, 119.33], kind: village, note: "Geirnaert (approximate)" }
 flows: []
 sources:
-  - hoskins2002
+  - hoskins2002: "p. 801"
   - kuipers1998
-  - keane1997
+  - keane1997: "p. xvi"
   - vel2008: "p. 39"
   - geirnaert1996: "p. 92"
 ```

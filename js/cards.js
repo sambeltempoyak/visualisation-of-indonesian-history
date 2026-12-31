@@ -38,8 +38,25 @@ export function citeDom(s, pages) {
   return el('span', { class: 'cite' }, parts);
 }
 
-/** One numbered source entry with badges + Verify button. */
-export function sourceItem(D, ref, n) {
+/** Page numbers of one citation, and how sure they are. `check` is set by tools/data-build/core/apply_pages.py. */
+const PAGE_CHECK = {
+  chapter: ['chapter range', 'The whole chapter that covers this. The exact page is not pinned down yet.'],
+  index: ['from the index', "Taken from the book's own index."],
+};
+function pagesDom(ref, s) {
+  if (ref.pages) {
+    const several = /[–,]/.test(ref.pages.replace(/^vol\. \d+, /, ''));
+    const [label, title] = PAGE_CHECK[ref.check] || [];
+    const text = ref.pages.startsWith('vol.') ? ref.pages.replace(/^(vol\. \d+, )/, several ? '$1pp. ' : '$1p. ') : `${several ? 'pp.' : 'p.'} ${ref.pages}`;
+    return el('span', { class: 'src-pages' }, ` ${text}`, label ? el('span', { class: 'src-check', title }, ` (${label})`) : null);
+  }
+  if (ref.check === 'query') return el('span', { class: 'src-check' }, ' This citation is being checked.');
+  if (!s.pages && ['book', 'thesis', 'primary'].includes(s.type)) return el('span', { class: 'src-check' }, ' Page not given yet.');
+  return null;
+}
+
+/** One numbered source entry with badges + Verify button. `cited` = shown under a card, so the page matters. */
+export function sourceItem(D, ref, n, { cited = false } = {}) {
   const id = ref.id ?? ref, s = D.sourceById.get(id);
   if (!s) return el('li', { class: 'src missing' }, el('span', { class: 'chip chip-missing' }, `missing source: ${id}`));
   const result = el('div', { class: 'verify-result', 'aria-live': 'polite' });
@@ -50,7 +67,7 @@ export function sourceItem(D, ref, n) {
   const links = [doiUrl(s) && el('a', { href: doiUrl(s), target: '_blank', rel: 'noopener' }, 'doi:' + s.doi), s.url && el('a', { href: s.url, target: '_blank', rel: 'noopener' }, 'Link ↗'), s.isbn && el('span', { class: 'isbn' }, 'ISBN ' + s.isbn)].filter(Boolean);
   return el('li', { class: 'src', 'data-src': id },
     el('div', { class: 'src-main' },
-      el('div', { class: 'src-cite' }, citeDom(s), ref.pages ? el('span', { class: 'src-pages' }, ` pp. ${ref.pages}`) : null),
+      el('div', { class: 'src-cite' }, citeDom(s), cited ? pagesDom(typeof ref === 'string' ? { id } : ref, s) : null),
       el('div', { class: 'src-badges' }, el('span', { class: 'tag' }, TYPE_LABEL[s.type] || s.type),
         s.peer_reviewed ? el('span', { class: 'tag b-peer' }, 'Peer-reviewed') : null, s.open_access ? el('span', { class: 'tag b-oa' }, 'Open access') : null,
         s.library === 'mendeley' ? el('span', { class: 'tag b-lib' }, 'Ejak\'s library') : null),
@@ -59,7 +76,7 @@ export function sourceItem(D, ref, n) {
 }
 function sourcesList(D, refs, { title = 'Sources' } = {}) {
   const sec = el('section', { class: 'card-sec' });
-  const ol = el('ol', { class: 'sources' }, refs.map((r, i) => sourceItem(D, r, i + 1)));
+  const ol = el('ol', { class: 'sources' }, refs.map((r, i) => sourceItem(D, r, i + 1, { cited: true })));
   const all = el('button', { class: 'btn btn-sm', onclick: async () => {
     all.disabled = true; all.textContent = 'Verifying…';
     const list = refs.map(r => D.sourceById.get(r.id ?? r)).filter(Boolean);

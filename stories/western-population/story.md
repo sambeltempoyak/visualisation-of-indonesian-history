@@ -21,7 +21,7 @@ flows:
   - { kind: colonial, from: [4.9, 52.37], to: [106.81, -6.13], via: [[1.5, 50.8], [-5.5, 48.3], [-9.8, 42.5], [-9.8, 37.0], [11.0, 37.6], [32.4, 31.3], [32.5, 30.0], [43.0, 12.5], [55.0, 13.0], [79.5, 5.8], [92.0, -2.0], [102.0, -7.5]], label: "Company servants from the Netherlands", weight: 2 }
 sources:
   - vink2019: "pp. 27, 36"
-  - taylor2009: "publisher description only"
+  - taylor2009: "pp. 3–32 (chapter 1; book not read)"
 ```
 Markus Vink's census of the Dutch Indian Ocean world finds the European group in Batavia stagnant or declining. He counts 1,783 Europeans in 1699, about 8 per cent of the city, then 1,541 in 1749 and only 478 in 1797. Jean Gelman Taylor presents Batavia as a trading base that grew into the centre of the Dutch Asian empire, where Europeans and Asians changed one another.
 
@@ -58,7 +58,7 @@ camera: [-6.5, 107.5, 7]
 places:
   - { name: Batavia, at: [-6.13, 106.81], kind: city, note: "Taylor's case study of a hybrid Indo-Dutch elite" }
 sources:
-  - taylor2009: "publisher description only"
+  - taylor2009: "pp. 33–77 (chapters 2–3; book not read)"
   - bosma2008: "as reported in Van der Veur's review"
   - vanderveur2008: "pp. 187, 190"
   - bosma2012: "ch. 3 (Laarman), p. 52"
@@ -117,7 +117,7 @@ flows:
 places:
   - { name: Suez Canal, at: [30.5, 32.3], kind: port, note: "Opened 1869; connections with Europe greatly improved" }
 sources:
-  - locher2000: "Introduction, 'Historical Context' (unpaged)"
+  - locher2000: "p. 18"
   - pelzer1978: "pp. 87, 91"
 ```
 Locher-Scholten notes that after the Suez Canal opened in 1869, connections with Europe improved greatly, and the colony grew more attractive to Dutch newcomers. Pelzer's study of East Sumatra shows the colonial government using the 1870 Agrarian Law to hand land to European planters. No verified European counts for 1870–1900 were found, so this slide gives the cause, not a number.
@@ -138,7 +138,7 @@ flows:
   - { kind: capital, from: [4.9, 52.37], to: [98.7, 3.78], via: [[1.5, 50.8], [-5.5, 48.3], [-9.8, 42.5], [-9.8, 37.0], [11.0, 37.6], [32.4, 31.3], [32.5, 30.0], [43.0, 12.5], [55.0, 13.0], [79.5, 5.8], [88.0, 6.5], [94.5, 6.3], [98.2, 4.9]], label: "Planters and capital from 1863", weight: 2 }
 sources:
   - pelzer1978: "pp. 14, 35–36, 63"
-  - stoler1985: "whole book (not read; context only)"
+  - stoler1985: "pp. 15–16"
 ```
 Pelzer dates the Deli planting boom to 1863, when Nienhuys arrived, followed by Swiss and German planters in 1865–66. The government moved its seat to Medan in 1887. In 1930, Pelzer's table counts about 11,000 Europeans in East Sumatra: 0.7 per cent of 1.5 million people, but 5 per cent of Medan. Stoler's study covers this plantation belt from 1870.
 
@@ -151,7 +151,7 @@ places:
 flows:
   - { kind: migration, from: [4.9, 52.37], to: [106.81, -6.13], via: [[1.5, 50.8], [-5.5, 48.3], [-9.8, 42.5], [-9.8, 37.0], [11.0, 37.6], [32.4, 31.3], [32.5, 30.0], [43.0, 12.5], [55.0, 13.0], [79.5, 5.8], [92.0, -2.0], [102.0, -7.5]], label: "Totok men, then women and families", weight: 3 }
 sources:
-  - locher2000: "Introduction, note 27 (unpaged); a later passage at p. 86"
+  - locher2000: "pp. 19, 86"
   - bosma2012: "ch. 3 (Laarman), p. 52"
 ```
 Locher-Scholten finds the totok population of Java and Madura more than doubled between 1905 and 1930. European-born women there rose from about 4,000 to 26,000, and European women per 1,000 men climbed from 471 in 1880 to 884 in 1930. A later passage describes totokisation: better health, schools and sport made temporary stays easier, and a tropical Netherlands took shape.
@@ -188,7 +188,7 @@ places:
   - { name: Surabaya, at: [-7.25, 112.75], kind: city }
   - { name: Medan, at: [3.59, 98.67], kind: city, note: "About 11,000 Europeans in East Sumatra" }
 sources:
-  - locher2000: "Introduction, 'Historical Context' (unpaged)"
+  - locher2000: "p. 86"
   - castles1967: "p. 166 (Table III)"
   - pelzer1978: "p. 63"
 ```

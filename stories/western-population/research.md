@@ -56,7 +56,7 @@ Only the cloud workspace (web search and fetch). Library PDFs on Ejak's computer
 - 1930 counts for Bandung, Surabaya, Semarang, Malang, Medan city: not found.
 - Number leaving in 1957–58 specifically: not found. Total remaining in Indonesia after 1958: not found. The "West New Guinea dispute" as cause of 5 Dec 1957 comes from the brief; fetched sources only describe the event.
 - Dutch residents leaving New Guinea 1962–63; current Western population of Indonesia: not found.
-- Ricklefs 2008 and Stoler 1985 not read (Stoler cited as context only on slide 7). Cultivation System not covered, no verified source.
+- Ricklefs 2008 not read. Stoler 1985: only pp. 15–16 checked in a library scan (slide 7). Taylor 2009: chapter ranges come from Project MUSE, the book was not read. Cultivation System not covered, no verified source.
 - Volkstelling 1930 vol. VI itself not opened (Delpher/KITLV); figures via secondary sources. Primary entry has no publisher or print year.
 - Locher-Scholten p. 86 passage: chapter not identified. Bosma 2012 Jones page numbers inferred from running headers.
 - Captain & Sinke 398-camp figure: timing within 1945–46 not checked.

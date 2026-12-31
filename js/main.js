@@ -78,7 +78,7 @@ async function boot() {
   const ethno = createEthno({ D, map, reg, tip, ctx });
   const dl = createDataLayers({ D, map, reg, tip, ctx });
   createAdminLayers({ D, map, reg, tip, ctx });
-  reg.arrange(['wm-suku-map', 'language-areas', 'ethnic-areas', 'admin-kab', 'admin-kec', 'admin-desa', 'rivers', 'borders', 'place-names', 'languages', 'ethnic-groups', 'wm-suku-labels', 'routes', 'peoples', 'events']);
+  reg.arrange(['wm-suku-map', 'adat-law-areas', 'language-areas', 'ethnic-areas', 'admin-kab', 'admin-kec', 'admin-desa', 'rivers', 'borders', 'place-names', 'languages', 'ethnic-groups', 'wm-suku-labels', 'routes', 'peoples', 'events']);
   dl.applyCatalogue();
   const flyPts = (pts, o = {}) => (pts.length === 1 ? map.flyToView(pts[0], Math.max(lmap.getZoom(), o.zoom || 7.5), { duration: 1.2 }) : map.flyToBounds(pts, { pad: 70, maxZoom: 8, minZoom: 2, duration: 1.3 }));
 

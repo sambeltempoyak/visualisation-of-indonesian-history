@@ -7,15 +7,21 @@ An interactive Leaflet web map (v2, with GIS-style layers, analysis and stories)
 ## What is in it
 | | |
 |---|---|
-| Event cards | `data/events.json` — each with dates, place, certainty flag (established / debated / estimate), peoples, routes and page-level citations |
+| Event cards | `data/events.json` — each with dates, place, certainty flag (established / debated / estimate), peoples, routes and sources, with page numbers where they have been found (see below) |
 | Routes (arrows) | `data/routes.json` — migrations, trade, pilgrimage, slave and labour routes, colonial voyages, transmigration |
 | Peoples | `data/peoples.json` — ethnolinguistic groups located by Glottolog, with an impacts timeline |
 | Sources | `data/sources.json` — the single bibliography; mostly peer-reviewed journals and university-press monographs, with DOI/ISBN/URL |
+| Adat law areas | `data/peoples/adat-law-areas.geojson` — Van Vollenhoven's nineteen areas (ed. Holleman, p. 44) on today's regencies; each part says whether the edition names it or it was placed for this map. Built by `tools/data-build/adat-law/build.mjs` |
 | Languages | `data/languages.json` — 3,205 language points from Glottolog 5.4, used to generate the language-territory layer |
 | Map | `data/geo/` — Natural Earth 1:50m countries and rivers (public domain), used as the offline vector fallback and reference layers; basemaps via Esri and OSM tiles |
 | Notes | `data/notes.json` — additions and comments |
 
 Every source can be checked from the app: **Verify** queries Crossref and OpenAlex for the DOI (title match, citation count) or Open Library for the ISBN.
+
+### Page numbers
+The aim is a page number for every citation on an event card. That is not finished. As of 31 December 2026 there are 290 citations: 115 point to pages found by searching the text of the book itself, 3 to pages from a book's index, 28 to the chapter that covers the subject, 46 to a whole article or book chapter (its range is in the reference), and 7 carry older page numbers that were not rechecked. Another 78 still have no page, 8 are being checked because the source may not support the card, and 5 are websites, datasets or court decisions. The cards say which is which. Routes and peoples cite whole works.
+
+`tools/data-build/core/pages.tsv` lists every page added, how it was found, and the doubtful citations. To add pages, add rows there and run `python3 tools/data-build/core/apply_pages.py`.
 
 ## Adding or correcting things
 Ask Claude in the chat, e.g. *"add to the map: the 1740 Chinese massacre in Batavia, with Raben 1996"* or *"comment on the Banda card: …"*. Claude edits the JSON files, checks every id resolves, and pushes. Notes written inside the app are kept in your browser; use **Notes → Copy request for Claude** or **Open GitHub issue** to send them.

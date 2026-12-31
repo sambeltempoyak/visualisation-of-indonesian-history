@@ -44,6 +44,24 @@
   "default": false
  },
  {
+  "id": "adat-law-areas",
+  "name": "Adat law areas (Van Vollenhoven)",
+  "group": "Ethnicity & language",
+  "type": "geojson",
+  "url": "data/peoples/adat-law-areas.geojson",
+  "source_id": "vollenhoven2023",
+  "attribution": "Van Vollenhoven, ed. Holleman, p. 44; BIG boundaries",
+  "opacity": 1,
+  "default": false,
+  "style": {
+   "color": "#49546D",
+   "weight": 1.2,
+   "fillOpacity": 0.34,
+   "categoryField": "area"
+  },
+  "note": "Van Vollenhoven's nineteen adat law areas (rechtskringen), a colonial scholar's classification and not indigenous boundaries. Drawn on today's regencies, which did not exist then. Click an area to see whether the edition names it, treats it as an annex, or leaves it open so it was put with the nearest area for this map."
+ },
+ {
   "id": "wm-suku-map",
   "name": "Ethnolinguistic map (Kartapranata, Wikimedia)",
   "group": "Ethnicity & language",
