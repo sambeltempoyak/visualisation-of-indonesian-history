@@ -116,8 +116,8 @@ S("ricklefs2008","book","Ricklefs, M. C.",2008,"A History of Modern Indonesia si
   publisher="Palgrave Macmillan, Basingstoke", isbn="9780230546851")
 S("andaya2015","book","Andaya, Barbara Watson; Andaya, Leonard Y.",2015,"A History of Early Modern Southeast Asia, 1400–1830","Cambridge University Press",
   publisher="Cambridge University Press, Cambridge", isbn="9780521889926")
-S("andaya2017","book","Andaya, Barbara Watson; Andaya, Leonard Y.",2017,"A History of Malaysia (3rd ed.)","Palgrave",
-  publisher="Palgrave, London", isbn="9781137605146")
+S("andaya2001","book","Andaya, Barbara Watson; Andaya, Leonard Y.",2001,"A History of Malaysia (2nd ed.)","University of Hawai‘i Press",
+  publisher="University of Hawai‘i Press, Honolulu", isbn="9780824824259")
 S("andaya1993","book","Andaya, Leonard Y.",1993,"The World of Maluku: Eastern Indonesia in the Early Modern Period","University of Hawai‘i Press",
   publisher="University of Hawai‘i Press, Honolulu", isbn="0824814908")
 S("andaya2008","book","Andaya, Leonard Y.",2008,"Leaves of the Same Tree: Trade and Ethnicity in the Straits of Melaka","University of Hawai‘i Press",
@@ -158,8 +158,8 @@ S("kaartinen2010","book","Kaartinen, Timo",2010,"Songs of Travel, Stories of Pla
   publisher="Finnish Academy of Science and Letters, Helsinki", note="Banda Eli in the Kei Islands: descendants of Bandanese who fled the 1621 conquest.")
 
 # ---------- Europeans & colonial states ----------
-S("subrahmanyam2012","book","Subrahmanyam, Sanjay",2012,"The Portuguese Empire in Asia, 1500–1700: A Political and Economic History (2nd ed.)","Wiley-Blackwell",
-  publisher="Wiley-Blackwell, Chichester", isbn="9780470672914")
+S("subrahmanyam1993","book","Subrahmanyam, Sanjay",1993,"The Portuguese Empire in Asia, 1500–1700: A Political and Economic History","Longman",
+  publisher="Longman, London", isbn="0582050685")
 S("boxer1965","book","Boxer, C. R.",1965,"The Dutch Seaborne Empire, 1600–1800","Hutchinson",
   publisher="Hutchinson, London")
 S("gaastra2003","book","Gaastra, Femme S.",2003,"The Dutch East India Company: Expansion and Decline","Walburg Pers",
@@ -186,8 +186,8 @@ S("carey2007","book","Carey, Peter",2007,"The Power of Prophecy: Prince Dipanaga
   publisher="KITLV Press, Leiden", isbn="9789067183031")
 S("macknight2013","chapter","Macknight, Campbell",2013,"Studying trepangers","Macassan History and Heritage: Journeys, Encounters and Influences (ed. M. Clark & S. K. May)",
   oa=True, publisher="ANU E Press, Canberra", pages="19–39", doi="10.22459/MHH.06.2013.02")
-S("broome2010","book","Broome, Richard",2010,"Aboriginal Australians: A History since 1788 (4th ed.)","Allen & Unwin",
-  publisher="Allen & Unwin, Sydney", isbn="9781742371726")
+S("broome2002","book","Broome, Richard",2002,"Aboriginal Australians: Black Responses to White Dominance, 1788–2001 (3rd ed.)","Allen & Unwin",
+  publisher="Allen & Unwin, Crows Nest NSW", isbn="1865087556")
 S("ileto1979","book","Ileto, Reynaldo C.",1979,"Pasyon and Revolution: Popular Movements in the Philippines, 1840–1910","Ateneo de Manila University Press",
   publisher="Ateneo de Manila University Press, Quezon City")
 
@@ -297,8 +297,8 @@ S("aman1999","web","Aliansi Masyarakat Adat Nusantara (AMAN)",1999,"About AMAN �
   pr=False, oa=True, url="https://aman.or.id/")
 S("vickers2013","book","Vickers, Adrian",2013,"A History of Modern Indonesia (2nd ed.)","Cambridge University Press",
   publisher="Cambridge University Press, Cambridge", isbn="9781107624450")
-S("vickers1989","book","Vickers, Adrian",1989,"Bali: A Paradise Created","Periplus",
-  publisher="Periplus, Ringwood Vic.", isbn="0945971281", note="Colonial and tourist construction of 'Bali'; puputan of 1906/1908.")
+S("vickers2012","book","Vickers, Adrian",2012,"Bali: A Paradise Created (2nd ed.)","Tuttle Publishing",
+  publisher="Tuttle Publishing, Tokyo and Rutland VT", isbn="9780804842600", note="Colonial and tourist construction of 'Bali'; puputan of 1906/1908.")
 S("picard1996","book","Picard, Michel",1996,"Bali: Cultural Tourism and Touristic Culture","Archipelago Press",
   publisher="Archipelago Press, Singapore", isbn="9813018941")
 S("glottolog2026","dataset","Hammarström, Harald; Forkel, Robert; Haspelmath, Martin; Bank, Sebastian",2026,"Glottolog 5.4","Max Planck Institute for Evolutionary Anthropology",

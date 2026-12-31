@@ -682,15 +682,16 @@
   "isbn": "9780521889926"
  },
  {
-  "id": "andaya2017",
+  "id": "andaya2001",
   "type": "book",
   "authors": "Andaya, Barbara Watson; Andaya, Leonard Y.",
-  "year": 2017,
-  "title": "A History of Malaysia (3rd ed.)",
-  "container": "Palgrave",
+  "year": 2001,
+  "title": "A History of Malaysia (2nd ed.)",
+  "container": "University of Hawai‘i Press",
   "peer_reviewed": true,
   "open_access": false,
-  "publisher": "Palgrave, London"
+  "publisher": "University of Hawai‘i Press, Honolulu",
+  "isbn": "9780824824259"
  },
  {
   "id": "andaya1993",
@@ -915,16 +916,16 @@
   "note": "Banda Eli in the Kei Islands: descendants of Bandanese who fled the 1621 conquest."
  },
  {
-  "id": "subrahmanyam2012",
+  "id": "subrahmanyam1993",
   "type": "book",
   "authors": "Subrahmanyam, Sanjay",
-  "year": 2012,
-  "title": "The Portuguese Empire in Asia, 1500–1700: A Political and Economic History (2nd ed.)",
-  "container": "Wiley-Blackwell",
+  "year": 1993,
+  "title": "The Portuguese Empire in Asia, 1500–1700: A Political and Economic History",
+  "container": "Longman",
   "peer_reviewed": true,
   "open_access": false,
-  "publisher": "Wiley-Blackwell, Chichester",
-  "isbn": "9780470672914"
+  "publisher": "Longman, London",
+  "isbn": "0582050685"
  },
  {
   "id": "boxer1965",
@@ -1081,15 +1082,16 @@
   "isbn": "9789067183031"
  },
  {
-  "id": "broome2010",
+  "id": "broome2002",
   "type": "book",
   "authors": "Broome, Richard",
-  "year": 2010,
-  "title": "Aboriginal Australians: A History since 1788 (4th ed.)",
+  "year": 2002,
+  "title": "Aboriginal Australians: Black Responses to White Dominance, 1788–2001 (3rd ed.)",
   "container": "Allen & Unwin",
   "peer_reviewed": true,
   "open_access": false,
-  "publisher": "Allen & Unwin, Sydney"
+  "publisher": "Allen & Unwin, Crows Nest NSW",
+  "isbn": "1865087556"
  },
  {
   "id": "ileto1979",
@@ -1691,16 +1693,16 @@
   "isbn": "9781107624450"
  },
  {
-  "id": "vickers1989",
+  "id": "vickers2012",
   "type": "book",
   "authors": "Vickers, Adrian",
-  "year": 1989,
-  "title": "Bali: A Paradise Created",
-  "container": "Periplus",
+  "year": 2012,
+  "title": "Bali: A Paradise Created (2nd ed.)",
+  "container": "Tuttle Publishing",
   "peer_reviewed": true,
   "open_access": false,
-  "publisher": "Periplus, Ringwood Vic.",
-  "isbn": "0945971281",
+  "publisher": "Tuttle Publishing, Tokyo and Rutland VT",
+  "isbn": "9780804842600",
   "note": "Colonial and tourist construction of 'Bali'; puputan of 1906/1908."
  },
  {

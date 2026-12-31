@@ -223,7 +223,7 @@ E("melaka",1400,1511,"commerce","urban","Melaka",2.19,102.25,
  "Melaka, the great entrepôt",
  "Founded around 1400 by Parameswara, a prince from the Palembang line, Melaka became the hub of the Indian Ocean–China trade; its rulers converted to Islam in the 15th century.",
  "Tomé Pires, writing just after the Portuguese conquest, describes merchants from Gujarat, Tamil Nadu, Bengal, Java, Luzon and China, and dozens of languages in the streets. Reid estimates its population around 1500 at the order of 100,000. Melaka's court laws and literature (Sejarah Melayu) set the model of Malay kingship.",
- ["cortesao1944","reid1993:62–90","andaya2017","wade2005","miksic2013"], [5,6], certainty="estimate", peoples=["malay"])
+ ["cortesao1944","reid1993:62–90","andaya2001","wade2005","miksic2013"], [5,6], certainty="estimate", peoples=["malay"])
 E("ayutthaya",1351,1767,"commerce","urban","Ayutthaya",14.36,100.57,
  "Ayutthaya",
  "Siam's island capital on the Chao Phraya, a cosmopolitan port with Persian, Japanese, Portuguese, Dutch and Chinese quarters, until it was sacked by Burmese armies in 1767.",
@@ -293,7 +293,7 @@ E("portuguese-melaka",1509,1641,"commerce","contact","Melaka",2.19,102.25,
  "The Portuguese seize Melaka (1511)",
  "After a first visit by Diogo Lopes de Sequeira in 1509, Afonso de Albuquerque conquered Melaka in 1511; in 1512 Portuguese ships reached Banda and Ternate, the sources of nutmeg and cloves.",
  "This was the first sustained direct contact between Europe and the archipelago. The Portuguese 'Estado da Índia' was a network of fortresses and licences rather than a territorial empire; Muslim traders simply moved to Aceh, Johor, Banten and Makassar. Melaka fell to the Dutch and Johor in 1641.",
- ["subrahmanyam2012","cortesao1944","reid1993","andaya2017"], [6,7], peoples=["malay"], routes=["r-portuguese"])
+ ["subrahmanyam1993","cortesao1944","reid1993","andaya2001"], [6,7], peoples=["malay"], routes=["r-portuguese"])
 E("magellan",1521,1522,"commerce","contact","Mactan & Cebu",10.3,123.95,
  "Magellan's expedition and Lapulapu (1521)",
  "Magellan's Spanish fleet reached the Philippines from the Pacific in March 1521; Magellan was killed at Mactan by Lapulapu's forces. The survivors bought cloves at Tidore and returned home round the Cape — the first circumnavigation.",
@@ -304,7 +304,7 @@ E("portuguese-maluku",1522,1702,"commerce","colonial","Ternate, Ambon, Solor, Ti
  "Portuguese forts, Catholics and Topasses",
  "The Portuguese built a fort on Ternate (1522) but were expelled in 1575 after murdering Sultan Hairun; they shifted to Tidore, Ambon, Solor and Timor, where mixed 'Black Portuguese' (Topasses) controlled the sandalwood trade.",
  "Hans Hägerdal shows how Timorese lords and Topasses, not Lisbon, shaped Timor's colonial geography; the Portuguese capital moved from Lifau to Dili in 1769 — the root of Timor-Leste.",
- ["andaya1993","hagerdal2012","subrahmanyam2012"], [7], peoples=["ternatean","tetum","atoni"])
+ ["andaya1993","hagerdal2012","subrahmanyam1993"], [7], peoples=["ternatean","tetum","atoni"])
 E("spain-manila",1565,1898,"commerce","colonial","Manila",14.59,120.97,
  "Spain in the Philippines",
  "Miguel López de Legazpi founded a Spanish base at Cebu in 1565 and took Manila in 1571. Manila galleons carried American silver to Asia and Chinese silk to Acapulco until 1815.",
@@ -344,7 +344,7 @@ E("trepang",1720,1907,"company","trade","Marege' (Arnhem Land)",-12.0,136.5,
  "Makassan trepangers and Aboriginal Australians",
  "From about the 1720s, fleets of praus from Makassar sailed each monsoon to Arnhem Land and the Kimberley to collect and process trepang (sea cucumber) for the China market, trading with Yolŋu and other Aboriginal peoples.",
  "Macknight documents a long, mostly peaceful relationship that left Makassarese words in Yolŋu languages and Aboriginal people who travelled to Makassar. The South Australian government, which then administered the Northern Territory, ended the voyages by refusing licences in 1906–07.",
- ["macknight1976","broome2010","macknight2013"], [9,12], certainty="estimate", peoples=["yolngu","makassarese"], routes=["r-trepang"])
+ ["macknight1976","broome2002","macknight2013"], [9,12], certainty="estimate", peoples=["yolngu","makassarese"], routes=["r-trepang"])
 E("giyanti",1755,1755,"company","colonial","Surakarta & Yogyakarta",-7.57,110.82,
  "The partition of Mataram (1755)",
  "The Treaty of Giyanti, brokered by the VOC, split Mataram into the courts of Surakarta and Yogyakarta, completing Dutch paramountcy over Central Java.",
@@ -353,7 +353,7 @@ E("british-straits",1786,1826,"company","colonial","Penang & Singapore",3.0,101.
  "Penang, Singapore and the Straits Settlements",
  "The EIC acquired Penang in 1786 and Raffles founded a British post at Singapore in 1819; with Melaka they became the Straits Settlements in 1826.",
  "Britain also governed Java from 1811 to 1816 during the Napoleonic wars (Raffles' land-rent system). These free ports drew Chinese, Indian and archipelago traders and later became the hubs of indentured labour recruitment.",
- ["tarling1962","andaya2017","carey2007"], [7,8], routes=["r-eic"])
+ ["tarling1962","andaya2001","carey2007"], [7,8], routes=["r-eic"])
 E("voc-end",1799,1816,"company","colonial","Batavia",-6.2,106.85,
  "From company to colonial state",
  "Bankrupt and corrupt, the VOC was dissolved on 31 December 1799; its possessions passed to the Dutch state, and the Netherlands Indies was re-established after British rule in 1816.",
@@ -365,7 +365,7 @@ E("treaty-1824",1824,1824,"colonial","colonial","Strait of Malacca",1.8,103.0,
  "The Anglo-Dutch Treaty of 1824",
  "Britain and the Netherlands divided the Malay world along the Strait of Malacca: Britain kept the Peninsula and Singapore, the Dutch Sumatra and the islands to the south.",
  "This European line split societies that had long been one Malay world (Johor-Riau was cut in two). It is the origin of the Indonesia–Malaysia border and of separate 'Indonesian' and 'Malaysian' national histories.",
- ["tarling1962","andaya2017","ricklefs2008"], [8], peoples=["malay"])
+ ["tarling1962","andaya2001","ricklefs2008"], [8], peoples=["malay"])
 E("padri",1803,1838,"colonial","colonial","Minangkabau highlands",-0.3,100.4,
  "The Padri War, Minangkabau",
  "Islamic reformers (Padri) clashed with adat leaders in the Minangkabau highlands; the Dutch intervened from 1821 and defeated the Padri in 1837–38.",
@@ -395,7 +395,7 @@ E("bali-puputan",1906,1908,"colonial","colonial","Denpasar & Klungkung",-8.65,11
  "The puputan of Badung and Klungkung",
  "When Dutch troops invaded south Bali in 1906 and Klungkung in 1908, the royal courts walked out in ritual 'endings' (puputan) into rifle fire; hundreds died.",
  "Adrian Vickers shows how the colonial state then reinvented Bali as a living museum of Hindu-Javanese culture — the basis of later tourism.",
- ["vickers1989","ricklefs2008"], [8,12], peoples=["balinese"])
+ ["vickers2012","ricklefs2008"], [8,12], peoples=["balinese"])
 E("sumba-pacification",1906,1913,"colonial","colonial","Sumba",-9.6,119.6,
  "Sumba brought under direct rule",
  "Dutch military patrols subdued Sumba's domains between 1906 and 1913, after centuries of indirect contact through the slave and horse trades; colonial rule then created 'rajas' and districts that cut across older clan territories.",
@@ -405,7 +405,7 @@ E("british-malaya",1874,1909,"colonial","colonial","Perak & the Malay states",4.
  "British Malaya",
  "The Pangkor Engagement (1874) placed a British Resident in Perak after wars over tin; the Federated Malay States followed in 1895, and the 1909 treaty with Siam transferred Kedah, Perlis, Kelantan and Terengganu to Britain.",
  "Indirect rule preserved the Malay sultans and the idea of the Malays as the 'native' people, while Chinese and Indian immigrants dominated tin and rubber — the root of Malaysia's later communal politics. The Orang Asli were classed as 'aborigines' apart from the Malays.",
- ["andaya2017","harper1999","winichakul1994","turnbull1989"], [8], peoples=["malay","semai"])
+ ["andaya2001","harper1999","winichakul1994","turnbull1989"], [8], peoples=["malay","semai"])
 E("borneo-north",1841,1906,"colonial","colonial","Sarawak, Sabah & Brunei",3.5,113.5,
  "Brooke Sarawak, North Borneo and the shrinking of Brunei",
  "The adventurer James Brooke became Rajah of Sarawak in 1841; the British North Borneo Company took Sabah in 1881. Brunei, cut to two small enclaves, became a British protectorate (1888) with a Resident from 1906.",
@@ -429,7 +429,7 @@ E("australia-1788",1788,1901,"colonial","colonial","Sydney",-33.86,151.21,
  "British settlement of Australia",
  "The First Fleet founded a penal colony at Sydney in 1788; frontier violence, disease and land seizure devastated Aboriginal societies as settlement spread. The colonies federated in 1901.",
  "Australia is the region's settler colony: unlike the Indies or Malaya, the colonisers came to stay and replace. Northern Aboriginal peoples kept older ties with Makassar until colonial licensing ended the voyages in 1906–07.",
- ["broome2010"], [8,12], peoples=["yolngu"])
+ ["broome2002"], [8,12], peoples=["yolngu"])
 E("new-guinea",1828,1906,"colonial","colonial","New Guinea",-5.0,141.0,
  "Partitioning New Guinea",
  "The Dutch claimed western New Guinea to 141°E in 1828 (finalised 1848); Germany and Britain divided the east in 1884, the British part passing to Australia in 1906.",
@@ -464,7 +464,7 @@ E("kongsi",1760,1885,"company","mining","Montrado, West Borneo",0.95,109.1,
 E("malayan-tin",1840,1940,"colonial","mining","Larut & Kinta Valley",4.6,101.1,
  "Malayan tin",
  "Tin rushes in Larut and Kinta drew Chinese miners and secret societies; wars between them provided the pretext for British intervention in 1874.",
- "", ["wong1965","andaya2017","turnbull1989"], [9], routes=[])
+ "", ["wong1965","andaya2001","turnbull1989"], [9], routes=[])
 E("ombilin",1892,1940,"colonial","mining","Sawahlunto",-0.68,100.78,
  "Ombilin coal: convict labour in Minangkabau",
  "The Dutch opened the Ombilin coal mines at Sawahlunto in the 1890s, worked by chained convict labourers ('orang rantai'), contract coolies and Minangkabau workers; a railway linked the mines to Emmahaven (Padang).",
@@ -509,7 +509,7 @@ E("malayan-emergency",1948,1960,"revolution","independence","Malayan interior",4
 E("malaysia-1963",1963,1966,"revolution","independence","Malaysia & Borneo",2.5,111.0,
  "Malaysia, Konfrontasi and Singapore",
  "Malaysia was formed on 16 September 1963 from Malaya, Singapore, Sabah and Sarawak; Brunei stayed out after a 1962 revolt. Indonesia opposed it in a 'Confrontation' (1963–66); Singapore left Malaysia in 1965.",
- "", ["mackie1974","saunders2002","andaya2017"], [10])
+ "", ["mackie1974","saunders2002","andaya2001"], [10])
 E("west-papua",1962,1969,"revolution","independence","West Papua",-3.5,138.5,
  "West Papua and the 'Act of Free Choice' (1969)",
  "Under the 1962 New York Agreement the Netherlands handed West New Guinea to UN and then Indonesian administration; in 1969 1,025 selected representatives voted for integration with Indonesia.",
@@ -569,7 +569,7 @@ E("bali-tourism",1924,2026,"nation","development","Bali",-8.5,115.26,
  "Tourism and 'touristic culture'",
  "From KPM steamship tours in the 1920s to mass tourism after 1970, Bali became a model of cultural tourism that Indonesia replicated elsewhere — including eastern islands such as Sumba.",
  "Michel Picard argues that tourism did not simply corrupt Balinese culture but produced a 'touristic culture' in which Balinese learned to see their own religion and arts through tourism's eyes.",
- ["picard1996","vickers1989"], [11,12], peoples=["balinese"])
+ ["picard1996","vickers2012"], [11,12], peoples=["balinese"])
 E("mifee",2010,2026,"nation","development","Merauke",-8.5,140.4,
  "MIFEE and food estates in Papua",
  "The Merauke Integrated Food and Energy Estate (from 2010) allocated over a million hectares of Marind lands for agribusiness; later 'food estate' projects have renewed the pressure.",

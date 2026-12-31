@@ -1374,7 +1374,9 @@
     "pages": "62–90"
    },
    {
-    "id": "andaya2017"
+    "id": "andaya2001",
+    "pages": "35, 42, 52–54",
+    "check": "seen"
    },
    {
     "id": "wade2005"
@@ -1853,7 +1855,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "subrahmanyam2012"
+    "id": "subrahmanyam1993",
+    "pages": "70, 72",
+    "check": "seen"
    },
    {
     "id": "cortesao1944"
@@ -1864,7 +1868,9 @@
     "check": "seen"
    },
    {
-    "id": "andaya2017"
+    "id": "andaya2001",
+    "pages": "58, 60",
+    "check": "seen"
    }
   ],
   "q": [
@@ -1939,7 +1945,9 @@
     "check": "chapter"
    },
    {
-    "id": "subrahmanyam2012"
+    "id": "subrahmanyam1993",
+    "pages": "135–136, 208–210",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2230,7 +2238,9 @@
     "id": "macknight1976"
    },
    {
-    "id": "broome2010"
+    "id": "broome2002",
+    "pages": "15, 124",
+    "check": "seen"
    },
    {
     "id": "macknight2013",
@@ -2299,7 +2309,9 @@
     "id": "tarling1962"
    },
    {
-    "id": "andaya2017"
+    "id": "andaya2001",
+    "pages": "114–115, 126",
+    "check": "seen"
    },
    {
     "id": "carey2007",
@@ -2365,7 +2377,9 @@
     "id": "tarling1962"
    },
    {
-    "id": "andaya2017"
+    "id": "andaya2001",
+    "pages": "117, 125–127",
+    "check": "seen"
    },
    {
     "id": "ricklefs2008",
@@ -2573,7 +2587,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "vickers1989"
+    "id": "vickers2012",
+    "pages": "58–60",
+    "check": "seen"
    },
    {
     "id": "ricklefs2008",
@@ -2646,7 +2662,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "andaya2017"
+    "id": "andaya2001",
+    "pages": "157–158, 186, 200–201",
+    "check": "seen"
    },
    {
     "id": "harper1999"
@@ -2815,7 +2833,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "broome2010"
+    "id": "broome2002",
+    "pages": "26, 31, 62",
+    "check": "seen"
    }
   ],
   "q": [
@@ -3056,7 +3076,9 @@
     "id": "wong1965"
    },
    {
-    "id": "andaya2017"
+    "id": "andaya2001",
+    "pages": "153, 158, 214",
+    "check": "seen"
    },
    {
     "id": "turnbull1989",
@@ -3369,7 +3391,9 @@
     "id": "saunders2002"
    },
    {
-    "id": "andaya2017"
+    "id": "andaya2001",
+    "pages": "286–288",
+    "check": "seen"
    }
   ],
   "q": [
@@ -3795,7 +3819,9 @@
     "check": "seen"
    },
    {
-    "id": "vickers1989"
+    "id": "vickers2012",
+    "pages": "130–132, 139, 252, 266–268",
+    "check": "seen"
    }
   ],
   "q": [

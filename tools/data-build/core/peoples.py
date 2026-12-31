@@ -40,11 +40,11 @@ P("sundanese","Sundanese","sund1252",AN+" › Sundanese","Indonesia","West Java 
  ["ricklefs2008"], autonym="Urang Sunda", lat=-6.9, lon=107.4)
 P("balinese","Balinese","bali1278",AN+" › Bali-Sasak-Sumbawa","Indonesia","Bali",
  "A Hindu society whose court culture inherited Majapahit's; later made into the archetype of 'cultural tourism'.",
- [("16th c.","After Majapahit's fall, Hindu-Javanese court culture continues in Gelgel and Klungkung.",["vickers1989"]),
+ [("16th c.","After Majapahit's fall, Hindu-Javanese court culture continues in Gelgel and Klungkung.",["vickers2012"]),
   ("1620–1830","Balinese courts export war captives as slaves to Batavia and beyond.",["vanderkraan1983"]),
-  ("1906–1908","Puputan: the royal houses of Badung and Klungkung die facing Dutch troops.",["vickers1989"]),
+  ("1906–1908","Puputan: the royal houses of Badung and Klungkung die facing Dutch troops.",["vickers2012"]),
   ("1920s–today","Tourism produces a 'touristic culture'.",["picard1996"])],
- ["vickers1989","picard1996"])
+ ["vickers2012","picard1996"])
 P("makassarese","Makassarese","maka1311",AN+" › South Sulawesi","Indonesia","South-west Sulawesi (Gowa–Tallo)",
  "Seafaring people of Gowa–Tallo, whose port of Makassar was the free-trading rival of the VOC.",
  [("1605","Rulers of Gowa–Tallo accept Islam.",["cummings2002"]),
@@ -86,10 +86,10 @@ P("orang-rimba","Orang Rimba (Kubu)","kubu1239",AN+" › Malayic","Indonesia","B
 P("malay","Malay","stan1306",AN+" › Malayic","Malaysia, Indonesia, Brunei, Singapore, Thailand","Straits of Malacca, coasts of Sumatra and Borneo",
  "A language and court culture spread through trade and Islam — 'Malayu' identity absorbed many origins.",
  [("682","Old Malay inscriptions of Srivijaya.",["manguin2004"]),
-  ("1400–1511","Melaka sets the model of Malay Muslim kingship.",["andaya2017"]),
+  ("1400–1511","Melaka sets the model of Malay Muslim kingship.",["andaya2001"]),
   ("1824","The Anglo-Dutch treaty splits the Malay world.",["tarling1962"]),
-  ("1957–","Defined in Malaysia's constitution as Muslim, Malay-speaking, following Malay custom.",["andaya2017"])],
- ["andaya2008","andaya2017"], lat=2.5, lon=102.0)
+  ("1957–","Defined in Malaysia's constitution as Muslim, Malay-speaking, following Malay custom.",["andaya2001"])],
+ ["andaya2008","andaya2001"], lat=2.5, lon=102.0)
 # ---- others ----
 P("jehai","Jahai (Semang Orang Asli)","jeha1242","Austroasiatic › Aslian","Malaysia, Thailand","Northern Malay Peninsula forests",
  "Semang foragers who carry the deepest local (Hòabìnhian) ancestry in mainland Southeast Asia.",
@@ -180,7 +180,7 @@ P("yolngu","Yolŋu","djam1256","Pama-Nyungan","Australia","North-east Arnhem Lan
  "Aboriginal clans of Arnhem Land with centuries of contact with Makassan trepangers.",
  [("65,000–50,000 BP","Descendants of the first peoples of Sahul.",["clarkson2017"]),
   ("1720–1907","Trade and exchange with Makassan trepangers.",["macknight1976"]),
-  ("1906–07","Northern Territory authorities (then under South Australia) end Makassan voyages.",["macknight1976"])],["macknight1976","broome2010"])
+  ("1906–07","Northern Territory authorities (then under South Australia) end Makassan voyages.",["macknight1976"])],["macknight1976","broome2002"])
 P("toraja","Toraja (Sa'dan)","tora1261",AN+" › South Sulawesi","Indonesia","Highland South Sulawesi",
  "Highland rice farmers famous for tongkonan houses and funeral feasts, largely Protestant since Dutch missions.",
  [("19th c.","Highlanders raided for slaves by lowland Bugis.",["sutherland1983"])],["pelras1996"])
