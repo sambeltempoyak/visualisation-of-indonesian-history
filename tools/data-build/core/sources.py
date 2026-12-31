@@ -272,7 +272,7 @@ S("butt2014","journal","Butt, Simon",2014,"Traditional land rights before the In
 S("mk2012","legal","Mahkamah Konstitusi Republik Indonesia",2013,"Putusan Nomor 35/PUU-X/2012 (customary forest is not state forest)","Constitutional Court of Indonesia",
   pr=False, oa=True, url="https://www.mkri.id/", note="Decision read 16 May 2013.")
 S("nicholas2000","book","Nicholas, Colin",2000,"The Orang Asli and the Contest for Resources: Indigenous Politics, Development and Identity in Peninsular Malaysia","IWGIA / COAC",
-  publisher="IWGIA, Copenhagen", oa=True)
+  publisher="IWGIA, Copenhagen", oa=True, url="https://www.coac.org.my/dashboard/modules/cms/cms~file/4898b596eaf16bc7e3bd970b65d8931e.pdf")
 S("leary1995","book","Leary, John D.",1995,"Violence and the Dream People: The Orang Asli in the Malayan Emergency, 1948–1960","Ohio University Center for International Studies",
   publisher="Ohio University CIS, Athens OH", isbn="0896801861")
 S("sager2008","thesis","Sager, Steven",2008,"The Sky is our Roof, the Earth our Floor: Orang Rimba Customs and Religion in the Bukit Duabelas Region of Jambi, Sumatra","PhD thesis, Australian National University",
