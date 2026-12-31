@@ -31,7 +31,7 @@ flows:
 sources:
   - reid1988: "pp. 1–10"
   - bellwood2007: "pp. 1–39"
-  - ananta2014: ""
+  - ananta2014: "p. 16"
 ```
 Indonesia is a chain of some seventeen thousand islands between mainland Asia and Australia. Reid describes the region as lands joined, not split, by the sea and timed by the monsoon winds, so outsiders arrived along a few great routes from India and China. Ananta and colleagues count over six hundred ethnic groups in the 2010 census. Sumba sits south of these routes, beyond the busy straits of Java and Sumatra.
 
@@ -149,7 +149,7 @@ flows:
   - { kind: migration, from: [113.26, 23.13], to: [106.8, -6.1], via: [[110.0, 12.0], [107.5, 2.0]], label: "Settlers to Java's ports", weight: 2 }
 sources:
   - vollenhoven1906: "pp. 4–5"
-  - wade2005: ""
+  - wade2005: "pp. 37–58 (whole article)"
   - reid1993: "pp. 62–90"
 ```
 Van Vollenhoven notes that the late Middle Ages brought Chinese settlers with their own popular law, which colonial law later treated as the law of "foreign orientals". Wade reassesses the Zheng He voyages of the early 1400s as a show of Ming power. Chinese communities grew in the ports of Java and later in the mining districts of Borneo and Bangka. In the sources used here, Sumba lay outside this network.
@@ -246,10 +246,10 @@ places:
 flows:
   - { kind: colonial, from: [106.85, -6.2], to: [119.41, -9.64], via: [[110.0, -6.5], [114.0, -7.6], [117.0, -8.7]], label: "Rule from Jakarta", weight: 3 }
 sources:
-  - elson2008: ""
-  - ananta2014: ""
+  - elson2008: "pp. 1–4"
+  - ananta2014: "pp. 8, 20"
   - vel2008: "pp. 34, 39"
-  - robinson2018: ""
+  - robinson2018: "pp. 118–176 (chapter range)"
 ```
 Elson traces how the idea of Indonesia took over the Dutch colonial territory whole. Ananta and colleagues show the Javanese as by far the largest group, and Java held the capital. Vel writes that from 1965 Sumba was ruled by a bureaucracy directed from Jakarta, which brought schools and roads and required everyone to belong to one of five recognised religions. Marapu was not one. Robinson describes the killings of 1965 that made that requirement dangerous.
 
@@ -272,7 +272,7 @@ flows:
 sources:
   - vel2019: "pp. 436, 440–441, 447"
   - morizcha2021: "p. 10"
-  - henley2007: ""
+  - henley2007: "pp. 1, 14"
   - mk2012: ""
 ```
 After decentralisation, the newest wave is capital. Vel and Makambombu report a 2015 location permit of nearly 53,000 hectares for sugarcane in East Sumba, and the founding of AMAN's Sumba branch in 2017. Morizcha records a continuing dispute with the Marapu community. Davidson and Henley show how adat, a colonial category, became the language of indigenous claims, and the Constitutional Court in 2012 ruled that customary forest is not state forest.
@@ -291,7 +291,7 @@ places:
 flows: []
 sources:
   - vel2008: "pp. 34, 39"
-  - keane1997: ""
+  - keane1997: "pp. 45, 215"
   - vollenhoven1906: "pp. 4–5"
 ```
 Read through Van Vollenhoven's layers, Sumba is unusual. The Hindu-Buddhist and Chinese waves barely touched it, Islam stayed on its coast, and the West came first as a slave trade and late as a government. Keane and Vel describe an island where ancestral ritual and clan still order land and status. That makes Sumba a place to see how indigenous space is made and defended when each new power claims it.

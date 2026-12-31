@@ -19,7 +19,7 @@ An interactive Leaflet web map (v2, with GIS-style layers, analysis and stories)
 Every source can be checked from the app: **Verify** queries Crossref and OpenAlex for the DOI (title match, citation count) or Open Library for the ISBN.
 
 ### Page numbers
-The aim is a page number for every citation on an event card. That is not finished. As of 29 December 2026 there are 278 citations: 67 point to pages found by searching the text of the book itself, 3 to pages from a book's index, 28 to the chapter that covers the subject, 46 to a whole article or book chapter (its range is in the reference), and 7 carry older page numbers that were not rechecked. Another 115 still have no page, 7 are being checked because the source may not support the card, and 5 are websites, datasets or court decisions. The cards say which is which. Routes and peoples cite whole works.
+The aim is a page number for every citation on an event card. That is not finished. As of 31 December 2026 there are 290 citations: 102 point to pages found by searching the text of the book itself, 3 to pages from a book's index, 28 to the chapter that covers the subject, 46 to a whole article or book chapter (its range is in the reference), and 7 carry older page numbers that were not rechecked. Another 91 still have no page, 8 are being checked because the source may not support the card, and 5 are websites, datasets or court decisions. The cards say which is which. Routes and peoples cite whole works.
 
 `tools/data-build/core/pages.tsv` lists every page added, how it was found, and the doubtful citations. To add pages, add rows there and run `python3 tools/data-build/core/apply_pages.py`.
 

@@ -138,6 +138,8 @@ S("macknight1976","book","Macknight, C. C.",1976,"The Voyage to Marege': Macassa
 # ---------- Slavery ----------
 S("vink2003","journal","Vink, Markus",2003,"\"The World's Oldest Trade\": Dutch slavery and slave trade in the Indian Ocean in the seventeenth century","Journal of World History",
   volume="14", issue="2", pages="131–177", doi="10.1353/jwh.2003.0026")
+S("turnbull1989","book","Turnbull, C. M.",1989,"A History of Malaysia, Singapore and Brunei","Allen & Unwin",
+  publisher="Allen & Unwin, Sydney", isbn="9780043640258")
 S("warren1981","book","Warren, James Francis",1981,"The Sulu Zone, 1768–1898: The Dynamics of External Trade, Slavery, and Ethnicity in the Transformation of a Southeast Asian Maritime State","Singapore University Press",
   publisher="Singapore University Press, Singapore", note="Iranun and Balangingi raiding supplied slaves for the Sulu sultanate's trade with China.")
 S("sutherland1983","chapter","Sutherland, Heather",1983,"Slavery and the slave trade in South Sulawesi, 1660s–1800s","Slavery, Bondage and Dependency in Southeast Asia (ed. A. Reid)",
@@ -182,6 +184,8 @@ S("hagerdal2012","book","Hägerdal, Hans",2012,"Lords of the Land, Lords of the 
   publisher="KITLV Press, Leiden", oa=True, isbn="9789067183789")
 S("carey2007","book","Carey, Peter",2007,"The Power of Prophecy: Prince Dipanagara and the End of an Old Order in Java, 1785–1855","KITLV Press",
   publisher="KITLV Press, Leiden", isbn="9789067183031")
+S("macknight2013","chapter","Macknight, Campbell",2013,"Studying trepangers","Macassan History and Heritage: Journeys, Encounters and Influences (ed. M. Clark & S. K. May)",
+  oa=True, publisher="ANU E Press, Canberra", pages="19–39", doi="10.22459/MHH.06.2013.02")
 S("broome2010","book","Broome, Richard",2010,"Aboriginal Australians: A History since 1788 (4th ed.)","Allen & Unwin",
   publisher="Allen & Unwin, Sydney", isbn="9781742371726")
 S("ileto1979","book","Ileto, Reynaldo C.",1979,"Pasyon and Revolution: Popular Movements in the Philippines, 1840–1910","Ateneo de Manila University Press",

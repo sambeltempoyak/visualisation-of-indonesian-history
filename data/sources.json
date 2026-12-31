@@ -790,6 +790,19 @@
   "publisher": "Melbourne University Press, Carlton"
  },
  {
+  "id": "macknight2013",
+  "type": "chapter",
+  "authors": "Macknight, Campbell",
+  "year": 2013,
+  "title": "Studying trepangers",
+  "container": "Macassan History and Heritage: Journeys, Encounters and Influences (ed. M. Clark & S. K. May)",
+  "peer_reviewed": true,
+  "open_access": true,
+  "publisher": "ANU E Press, Canberra",
+  "pages": "19–39",
+  "doi": "10.22459/MHH.06.2013.02"
+ },
+ {
   "id": "vink2003",
   "type": "journal",
   "authors": "Vink, Markus",
@@ -1030,6 +1043,18 @@
   "peer_reviewed": true,
   "open_access": false,
   "publisher": "RoutledgeCurzon, London"
+ },
+ {
+  "id": "turnbull1989",
+  "type": "book",
+  "authors": "Turnbull, C. M.",
+  "year": 1989,
+  "title": "A History of Malaysia, Singapore and Brunei",
+  "container": "Allen & Unwin",
+  "peer_reviewed": true,
+  "open_access": false,
+  "publisher": "Allen & Unwin, Sydney",
+  "isbn": "9780043640258"
  },
  {
   "id": "hagerdal2012",
@@ -1815,7 +1840,7 @@
   "peer_reviewed": true,
   "open_access": false,
   "url": "https://nuspress.nus.edu.sg/products/iranun-and-balangingi",
-  "note": "Verified via the NUS Press catalogue page (description only; book not read) and via Sutherland's 2004 review article in JSEAS, which names it as Singapore University Press 2002, 585 pp. Academic press monograph. ISBN not recorded because the page lists the 2003 NUS edition."
+  "note": "Verified via the NUS Press catalogue page (description) and via Sutherland's 2004 review article in JSEAS, which names it as Singapore University Press 2002, 585 pp. The cited pages were read in a library scan on 31 December 2026. Academic press monograph. ISBN not recorded because the page lists the 2003 NUS edition."
  },
  {
   "id": "sutherland2004",

@@ -537,7 +537,9 @@
     "id": "higham2014"
    },
    {
-    "id": "bellwood2007"
+    "id": "bellwood2007",
+    "pages": "272, 277–279, 281",
+    "check": "seen"
    }
   ],
   "q": [
@@ -923,7 +925,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "sen2003"
+    "id": "sen2003",
+    "pages": "107–108, 160, 176",
+    "check": "seen"
    },
    {
     "id": "takakusu1896",
@@ -936,7 +940,9 @@
     "check": "seen"
    },
    {
-    "id": "lieberman2003"
+    "id": "lieberman2003",
+    "pages": "89, 91, 212, 358",
+    "check": "seen"
    }
   ],
   "q": [
@@ -1053,7 +1059,9 @@
     "check": "seen"
    },
    {
-    "id": "sen2003"
+    "id": "sen2003",
+    "pages": "107, 220",
+    "check": "seen"
    }
   ],
   "q": [
@@ -1291,6 +1299,11 @@
   "sources": [
    {
     "id": "warren1981"
+   },
+   {
+    "id": "warren2002",
+    "pages": "56, 406, 413–414",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2218,6 +2231,11 @@
    },
    {
     "id": "broome2010"
+   },
+   {
+    "id": "macknight2013",
+    "pages": "21–23, 26",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2284,7 +2302,9 @@
     "id": "andaya2017"
    },
    {
-    "id": "carey2007"
+    "id": "carey2007",
+    "pages": "281, 283, 285",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2346,6 +2366,11 @@
    },
    {
     "id": "andaya2017"
+   },
+   {
+    "id": "ricklefs2008",
+    "pages": "174, 179",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2376,6 +2401,11 @@
    },
    {
     "id": "kahn1993"
+   },
+   {
+    "id": "ricklefs2008",
+    "pages": "172–174",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2403,7 +2433,9 @@
   "certainty": "estimate",
   "sources": [
    {
-    "id": "carey2007"
+    "id": "carey2007",
+    "pages": "602, 653",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2542,6 +2574,11 @@
   "sources": [
    {
     "id": "vickers1989"
+   },
+   {
+    "id": "ricklefs2008",
+    "pages": "166",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2569,7 +2606,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "hoskins1993"
+    "id": "hoskins1993",
+    "pages": "124–125, 128, 315–317",
+    "check": "seen"
    },
    {
     "id": "vel2008",
@@ -2614,6 +2653,11 @@
    },
    {
     "id": "winichakul1994"
+   },
+   {
+    "id": "turnbull1989",
+    "pages": "137–138, 154, 184",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2645,6 +2689,11 @@
    },
    {
     "id": "king1993"
+   },
+   {
+    "id": "turnbull1989",
+    "pages": "158, 165, 167",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2731,7 +2780,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "ileto1979"
+    "id": "ileto1979",
+    "pages": "75, 115",
+    "check": "seen"
    },
    {
     "id": "tarling1992",
@@ -2796,6 +2847,11 @@
    },
    {
     "id": "drooglever2009"
+   },
+   {
+    "id": "ricklefs2008",
+    "pages": "168–169",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2824,13 +2880,18 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "breman1989"
+    "id": "breman1989",
+    "pages": "13, 39",
+    "check": "seen"
    },
    {
-    "id": "stoler1985"
+    "id": "stoler1985",
+    "pages": "15–16, 28",
+    "check": "seen"
    },
    {
-    "id": "kaur2004"
+    "id": "kaur2004",
+    "check": "query"
    }
   ],
   "q": [
@@ -2863,7 +2924,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "hoefte1998"
+    "id": "hoefte1998",
+    "pages": "3",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2895,7 +2958,9 @@
     "id": "sandhu1969"
    },
    {
-    "id": "kaur2004"
+    "id": "kaur2004",
+    "pages": "66–67",
+    "check": "seen"
    },
    {
     "id": "harper1999"
@@ -2926,6 +2991,11 @@
   "sources": [
    {
     "id": "heidhues1992"
+   },
+   {
+    "id": "ricklefs2008",
+    "pages": "84–85, 171",
+    "check": "seen"
    }
   ],
   "q": [
@@ -2987,6 +3057,11 @@
    },
    {
     "id": "andaya2017"
+   },
+   {
+    "id": "turnbull1989",
+    "pages": "133–134, 137–138",
+    "check": "seen"
    }
   ],
   "q": [
@@ -3070,7 +3145,9 @@
   "certainty": "estimate",
   "sources": [
    {
-    "id": "sato1994"
+    "id": "sato1994",
+    "pages": "154–160",
+    "check": "seen"
    },
    {
     "id": "ricklefs2008",
@@ -3110,7 +3187,9 @@
     "check": "chapter"
    },
    {
-    "id": "kirksey2012"
+    "id": "kirksey2012",
+    "pages": "11–12",
+    "check": "seen"
    }
   ],
   "q": [
@@ -3282,7 +3361,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "mackie1974"
+    "id": "mackie1974",
+    "pages": "3, 117, 174, 181",
+    "check": "seen"
    },
    {
     "id": "saunders2002"
@@ -3353,6 +3434,11 @@
    {
     "id": "hagerdal2012",
     "check": "query"
+   },
+   {
+    "id": "ricklefs2008",
+    "pages": "342–343, 385–387",
+    "check": "seen"
    }
   ],
   "q": [
@@ -3381,6 +3467,11 @@
   "sources": [
    {
     "id": "saunders2002"
+   },
+   {
+    "id": "turnbull1989",
+    "pages": "284, 295",
+    "check": "seen"
    }
   ],
   "q": [
@@ -3410,7 +3501,9 @@
     "check": "chapter"
    },
    {
-    "id": "li2007"
+    "id": "li2007",
+    "pages": "8, 24, 53",
+    "check": "seen"
    }
   ],
   "q": [
@@ -3439,7 +3532,9 @@
     "id": "li2000"
    },
    {
-    "id": "li2007"
+    "id": "li2007",
+    "pages": "58, 98–99, 102",
+    "check": "seen"
    },
    {
     "id": "gaveau2016"
@@ -3475,10 +3570,14 @@
     "id": "fearnside1997"
    },
    {
-    "id": "hardjono1977"
+    "id": "hardjono1977",
+    "pages": "16–18, 20",
+    "check": "seen"
    },
    {
-    "id": "li2007"
+    "id": "li2007",
+    "pages": "79, 81–84",
+    "check": "seen"
    }
   ],
   "q": [
@@ -3586,7 +3685,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "schulte2010"
+    "id": "schulte2010",
+    "pages": "12–13, 18–19",
+    "check": "seen"
    },
    {
     "id": "henley2007",
@@ -3689,7 +3790,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "picard1996"
+    "id": "picard1996",
+    "pages": "23–25, 45–46, 205",
+    "check": "seen"
    },
    {
     "id": "vickers1989"
@@ -3787,7 +3890,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "sager2008"
+    "id": "sager2008",
+    "pages": "13–15, 17",
+    "check": "seen"
    },
    {
     "id": "li2021",
@@ -3827,7 +3932,9 @@
     "id": "blust1995"
    },
    {
-    "id": "bellwood2007"
+    "id": "bellwood2007",
+    "pages": "104–105, 124–126",
+    "check": "seen"
    }
   ],
   "q": [

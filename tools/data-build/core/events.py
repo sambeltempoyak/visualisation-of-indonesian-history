@@ -212,7 +212,7 @@ E("sulu-zone",1768,1898,"company","slavery","Jolo, Sulu",6.05,121.0,
  "The Sulu Zone",
  "Iranun and Balangingi raiders based in the Sulu sultanate seized tens of thousands of captives across the Philippines, Borneo, Sulawesi and Maluku to work in Sulu's trade in sea and forest products for the China market.",
  "James Warren's classic study shows that the British country trade's demand for trepang, pearl and birds' nests drove slave raiding — global commerce and 'piracy' were linked, not opposed.",
- ["warren1981"], [5,9], peoples=["tausug"], routes=["r-sulu-west","r-sulu-north","r-sulu-south"])
+ ["warren1981","warren2002"], [5,9], peoples=["tausug"], routes=["r-sulu-west","r-sulu-north","r-sulu-south"])
 E("papua-slaves",1600,1870,"company","slavery","Raja Ampat & Papuan coast",-0.9,130.9,
  "Papuans in the Maluku slave trade",
  "The Sultan of Tidore claimed Papuan coasts and islands as dependencies; tribute and raids supplied Papuan slaves to Maluku and beyond.",
@@ -344,7 +344,7 @@ E("trepang",1720,1907,"company","trade","Marege' (Arnhem Land)",-12.0,136.5,
  "Makassan trepangers and Aboriginal Australians",
  "From about the 1720s, fleets of praus from Makassar sailed each monsoon to Arnhem Land and the Kimberley to collect and process trepang (sea cucumber) for the China market, trading with Yolŋu and other Aboriginal peoples.",
  "Macknight documents a long, mostly peaceful relationship that left Makassarese words in Yolŋu languages and Aboriginal people who travelled to Makassar. The South Australian government, which then administered the Northern Territory, ended the voyages by refusing licences in 1906–07.",
- ["macknight1976","broome2010"], [9,12], certainty="estimate", peoples=["yolngu","makassarese"], routes=["r-trepang"])
+ ["macknight1976","broome2010","macknight2013"], [9,12], certainty="estimate", peoples=["yolngu","makassarese"], routes=["r-trepang"])
 E("giyanti",1755,1755,"company","colonial","Surakarta & Yogyakarta",-7.57,110.82,
  "The partition of Mataram (1755)",
  "The Treaty of Giyanti, brokered by the VOC, split Mataram into the courts of Surakarta and Yogyakarta, completing Dutch paramountcy over Central Java.",
@@ -365,12 +365,12 @@ E("treaty-1824",1824,1824,"colonial","colonial","Strait of Malacca",1.8,103.0,
  "The Anglo-Dutch Treaty of 1824",
  "Britain and the Netherlands divided the Malay world along the Strait of Malacca: Britain kept the Peninsula and Singapore, the Dutch Sumatra and the islands to the south.",
  "This European line split societies that had long been one Malay world (Johor-Riau was cut in two). It is the origin of the Indonesia–Malaysia border and of separate 'Indonesian' and 'Malaysian' national histories.",
- ["tarling1962","andaya2017"], [8], peoples=["malay"])
+ ["tarling1962","andaya2017","ricklefs2008"], [8], peoples=["malay"])
 E("padri",1803,1838,"colonial","colonial","Minangkabau highlands",-0.3,100.4,
  "The Padri War, Minangkabau",
  "Islamic reformers (Padri) clashed with adat leaders in the Minangkabau highlands; the Dutch intervened from 1821 and defeated the Padri in 1837–38.",
  "Christine Dobbin links the reform movement to the coffee and trade boom in the highlands. The war folded Minangkabau into the colonial state while the famous 'adat basandi syarak, syarak basandi Kitabullah' (adat founded on Islamic law) settlement emerged later.",
- ["dobbin1983","kahn1993"], [8,12], peoples=["minangkabau"])
+ ["dobbin1983","kahn1993","ricklefs2008"], [8,12], peoples=["minangkabau"])
 E("java-war",1825,1830,"colonial","colonial","Central Java",-7.8,110.36,
  "The Java War (1825–30)",
  "Prince Dipanagara of Yogyakarta led a war against Dutch rule in which perhaps 200,000 Javanese died; his capture in 1830 ended the old Javanese order.",
@@ -395,7 +395,7 @@ E("bali-puputan",1906,1908,"colonial","colonial","Denpasar & Klungkung",-8.65,11
  "The puputan of Badung and Klungkung",
  "When Dutch troops invaded south Bali in 1906 and Klungkung in 1908, the royal courts walked out in ritual 'endings' (puputan) into rifle fire; hundreds died.",
  "Adrian Vickers shows how the colonial state then reinvented Bali as a living museum of Hindu-Javanese culture — the basis of later tourism.",
- ["vickers1989"], [8,12], peoples=["balinese"])
+ ["vickers1989","ricklefs2008"], [8,12], peoples=["balinese"])
 E("sumba-pacification",1906,1913,"colonial","colonial","Sumba",-9.6,119.6,
  "Sumba brought under direct rule",
  "Dutch military patrols subdued Sumba's domains between 1906 and 1913, after centuries of indirect contact through the slave and horse trades; colonial rule then created 'rajas' and districts that cut across older clan territories.",
@@ -405,12 +405,12 @@ E("british-malaya",1874,1909,"colonial","colonial","Perak & the Malay states",4.
  "British Malaya",
  "The Pangkor Engagement (1874) placed a British Resident in Perak after wars over tin; the Federated Malay States followed in 1895, and the 1909 treaty with Siam transferred Kedah, Perlis, Kelantan and Terengganu to Britain.",
  "Indirect rule preserved the Malay sultans and the idea of the Malays as the 'native' people, while Chinese and Indian immigrants dominated tin and rubber — the root of Malaysia's later communal politics. The Orang Asli were classed as 'aborigines' apart from the Malays.",
- ["andaya2017","harper1999","winichakul1994"], [8], peoples=["malay","semai"])
+ ["andaya2017","harper1999","winichakul1994","turnbull1989"], [8], peoples=["malay","semai"])
 E("borneo-north",1841,1906,"colonial","colonial","Sarawak, Sabah & Brunei",3.5,113.5,
  "Brooke Sarawak, North Borneo and the shrinking of Brunei",
  "The adventurer James Brooke became Rajah of Sarawak in 1841; the British North Borneo Company took Sabah in 1881. Brunei, cut to two small enclaves, became a British protectorate (1888) with a Resident from 1906.",
  "Oil found at Seria in 1929 made Brunei rich. It stayed out of Malaysia in 1963 and became independent only in 1984. The Brookes' rule relied on Iban levies, setting Dayak groups against each other.",
- ["saunders2002","king1993"], [8,9], peoples=["iban"])
+ ["saunders2002","king1993","turnbull1989"], [8,9], peoples=["iban"])
 E("siam",1855,1909,"colonial","colonial","Siam (Thailand)",14.0,100.5,
  "Siam: never colonised, but re-mapped",
  "The Bowring Treaty (1855) opened Siam to British trade; under Mongkut and Chulalongkorn it modernised and survived as a buffer between British Burma/Malaya and French Indochina, losing Laos and Cambodian provinces (1893–1907) and the northern Malay states (1909).",
@@ -434,7 +434,7 @@ E("new-guinea",1828,1906,"colonial","colonial","New Guinea",-5.0,141.0,
  "Partitioning New Guinea",
  "The Dutch claimed western New Guinea to 141°E in 1828 (finalised 1848); Germany and Britain divided the east in 1884, the British part passing to Australia in 1906.",
  "The 141st meridian — a line drawn in Europe — still divides Papuan peoples between Indonesia and Papua New Guinea.",
- ["chauvel2005","drooglever2009"], [8,12], peoples=["dani","marind"])
+ ["chauvel2005","drooglever2009","ricklefs2008"], [8,12], peoples=["dani","marind"])
 
 # ===================== 9. LABOUR, PLANTATIONS, MINES =====================
 E("deli",1863,1940,"colonial","labour","Deli, East Sumatra",3.6,98.67,
@@ -456,7 +456,7 @@ E("bangka",1710,1940,"company","mining","Bangka",-2.1,106.1,
  "Bangka tin and Chinese miners",
  "Tin was found on Bangka around 1710; the Palembang sultan, then the Dutch state, brought in Chinese miners who formed lasting communities.",
  "Mary Somers Heidhues shows how Chinese miners and Malay pepper farmers built a distinctive island society.",
- ["heidhues1992"], [9])
+ ["heidhues1992","ricklefs2008"], [9])
 E("kongsi",1760,1885,"company","mining","Montrado, West Borneo",0.95,109.1,
  "The gold kongsi of West Borneo",
  "Chinese gold miners organised self-governing federations (kongsi) in West Borneo from the 1760s, trading and intermarrying with Dayak communities, until the Dutch destroyed them by 1884.",
@@ -464,7 +464,7 @@ E("kongsi",1760,1885,"company","mining","Montrado, West Borneo",0.95,109.1,
 E("malayan-tin",1840,1940,"colonial","mining","Larut & Kinta Valley",4.6,101.1,
  "Malayan tin",
  "Tin rushes in Larut and Kinta drew Chinese miners and secret societies; wars between them provided the pretext for British intervention in 1874.",
- "", ["wong1965","andaya2017"], [9], routes=[])
+ "", ["wong1965","andaya2017","turnbull1989"], [9], routes=[])
 E("ombilin",1892,1940,"colonial","mining","Sawahlunto",-0.68,100.78,
  "Ombilin coal: convict labour in Minangkabau",
  "The Dutch opened the Ombilin coal mines at Sawahlunto in the 1890s, worked by chained convict labourers ('orang rantai'), contract coolies and Minangkabau workers; a railway linked the mines to Emmahaven (Padang).",
@@ -518,11 +518,11 @@ E("west-papua",1962,1969,"revolution","independence","West Papua",-3.5,138.5,
 E("timor",1975,2002,"nation","independence","Timor-Leste",-8.75,125.9,
  "East Timor: invasion and independence",
  "Indonesia invaded Portuguese Timor in December 1975. The truth commission (CAVR) estimated at least 102,800 conflict-related deaths during the occupation. After a UN-run referendum in 1999 and militia violence, Timor-Leste became independent in 2002.",
- "", ["cavr2005","hagerdal2012"], [10,12], peoples=["tetum"])
+ "", ["cavr2005","hagerdal2012","ricklefs2008"], [10,12], peoples=["tetum"])
 E("brunei-1984",1984,1984,"nation","independence","Bandar Seri Begawan",4.9,114.94,
  "Brunei's independence (1984)",
  "Brunei became fully independent on 1 January 1984 as an absolute monarchy funded by oil and gas.",
- "", ["saunders2002"], [10])
+ "", ["saunders2002","turnbull1989"], [10])
 
 # ===================== 11. 20TH-CENTURY DEVELOPMENT =====================
 E("killings-1965",1965,1966,"nation","development","Java, Bali, Sumatra",-7.5,112.0,
