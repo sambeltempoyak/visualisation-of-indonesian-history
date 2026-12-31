@@ -128,7 +128,7 @@ sources:
   - vollenhoven1906: "pp. 4–5"
   - ricklefs2008: "pp. 3–17"
   - reid1993: "pp. 62–90"
-  - cummings2002: ""
+  - cummings2002: "pp. 17–34 (chapter range)"
   - soelarto1980: "p. 28"
 ```
 Van Vollenhoven places the Islamic contribution to adat in the fourteenth and fifteenth centuries. Ricklefs traces Islam from Pasai in north Sumatra, and Reid shows it spreading with trade through Melaka and the ports of Java's north coast. Gowa-Tallo in Makassar accepted Islam in 1605. Sumba met this wave on its shoreline, through traders from Makassar and Bugis lands, while the interior kept its own ancestral religion.
@@ -172,7 +172,7 @@ flows:
   - { kind: slave, from: [119.42, -5.14], to: [106.81, -6.13], via: [[117.0, -5.6], [112.5, -5.6], [108.5, -5.4]], label: "Captives to Batavia", weight: 3 }
 sources:
   - vollenhoven1906: "pp. 4–5"
-  - gaastra2003: ""
+  - gaastra2003: "p. 17 (as cited in Paine 2013, p. 644)"
   - raben2008: "p. 127"
 ```
 For Van Vollenhoven, only with the Portuguese, English and Dutch from the sixteenth century did written Western rules begin to replace or supplement uncodified law. Gaastra describes the VOC, founded in 1602, as a trading company that made itself a state. Raben shows how its conquest of Makassar pulled eastern Indonesia into Batavia's slave market. This is the wave that reached Sumba first and hardest.
@@ -221,7 +221,7 @@ flows:
   - { kind: military, from: [123.6, -10.16], to: [119.41, -9.64], via: [[122.5, -9.9], [121.0, -9.9], [120.2, -9.8]], label: "Troops into West Sumba", weight: 3 }
 sources:
   - holleman2023: "pp. XXXIV–XLVII"
-  - burns2004: ""
+  - burns2004: "pp. 109–179 (chapter range)"
   - vel2008: "pp. 30–32"
 ```
 Holleman shows Van Vollenhoven fighting a 1904 bill to unify all law on the Dutch Civil Code, then, in 1919, a bill for Western-style land ownership that suited plantations. Burns shows how his school mapped the Indies into adat law circles. In the same years troops pacified Sumba, governed from Kupang as part of the Residency of Timor. Adat was being written down for the colony while Sumba was conquered.

@@ -1,54 +1,90 @@
-event	source	pages	check	evidence
+event	source	pages	check	evidence	via
 aceh	reid1993	106–107	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 aceh	ricklefs2008	36–38	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+aceh	reid2005	94–111	chapter	Chapter range from the publisher's contents: Trade and the Problem of Royal Power in Aceh, c. 1550–1700
 aceh-peace	aspinall2009	220–247	chapter	Chapter range from the publisher's contents: From War to Peace
 aceh-war	ricklefs2008	176–178	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+aceh-war	reid2005	335–354	chapter	Chapter range from the publisher's contents: Conflicting Histories: Aceh and Indonesia
 adat-revival	butt2014	67–68, 73	seen	Read in the open-access edition
 adat-revival	henley2007	1, 14, 275, 281	seen	Found in the text of the PDF in Ejak's library
+adat-revival	burns2004	207–226, 253–263	chapter	Chapter range from the publisher's contents: The Deep Structure of the Leiden Legacy, and Conclusion and Continuity
 amboyna	andaya1993	156	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 amboyna	boxer1965	229	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed; this passage is on the Breda negotiations, the 1623 trial itself was not found
 angkor	coedes1968	97, 162, 173	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+angkor	miksic2017	356–444	chapter	Chapter range from the publisher's contents: The Middle Classic, 900 to 1200 CE (e-book numbering less 22 front pages)
 asean	tarling1992	vol. 2, 585–646	chapter	Chapter range from the publisher's contents
+asean	reid2015	413–422	chapter	Chapter range from the publisher's contents: chapter 20, on the region
+australia-1788	broome2002	26, 31, 62	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. First Fleet 26 January 1788; epidemic of 1789
 ayutthaya	baker2009	8, 13, 21	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 ayutthaya	lieberman2003	212–337	chapter	Chapter range from the publisher's contents: A Stable, Maritime Consolidation: The Central Mainland
 ayutthaya	reid1993	70–73	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 bagan	lieberman2003	85–211	chapter	Chapter range from the publisher's contents: One Basin, Two Poles: The Western Mainland
+bagan	miksic2017	356–444	chapter	Chapter range from the publisher's contents: The Middle Classic, 900 to 1200 CE (e-book numbering less 22 front pages)
 bali-puputan	ricklefs2008	166	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+bali-puputan	vickers2012	58–60	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. the puputans of 1906 and 1908
 bali-tourism	picard1996	23–25, 45–46, 205	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+bali-tourism	vickers2012	130–132, 139, 252, 266–268	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. KPM brochures from 1914; mass tourism; Cultural Tourism in the 1970s
+banda	kaartinen2010	112–116	cited	Austronesian Paths and Journeys: the lament of the journey from Banda to Kei	Fox, Austronesian Paths and Journeys, 2021, pp. 9–10
 bangka	ricklefs2008	84–85, 171	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+bangka	heidhues1992	xiv–xv, 12, 54–61	cited	Global China Pulse: tin found about 1710 and the Hakka miners	Van der Lijn, in Global China Pulse, 2026
 banten	reid1993	34, 191, 212	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 banten	ricklefs2008	39–40, 98	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 batavia	ricklefs2008	33, 49–50, 112–113	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+batavia	raben1996	306–332	cited	Cities and the slave trade in early-modern Southeast Asia, by the same author: the neighbourhoods of Batavia	Raben, Cities and the Slave Trade, 2008, p. 123
+batavia	bosma2008	36–37	cited	Magnifying Perspectives: the burghers of Batavia and their limited openings	Peša and Gewald, Magnifying Perspectives, 2017, p. 90
+batavia-slaves	raben1996	91, 114, 121, 125	cited	Cities and the slave trade in early-modern Southeast Asia, by the same author: numbers, origins and supply regions of slaves	Raben, Cities and the Slave Trade, 2008, pp. 125–127, 131
+batavia-slaves	bosma2008	50	cited	Magnifying Perspectives: about 7,500 Mardijkers, freed slaves and their descendants, in Batavia at the end of the 17th century	Peša and Gewald, Magnifying Perspectives, 2017, p. 90
 bay-of-bengal	bellina2004	68–74	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+bay-of-bengal	hall2011	37–66	chapter	Chapter range from the publisher's contents: Early International Maritime Trade and Cultural Networking, ca. 100–500
 bondage	reid1988	121, 129–134	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 borneo-north	turnbull1989	158, 165, 167	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+borneo-north	saunders2002	69–98	chapter	Chapter range from the publisher's contents: two chapters, The Struggle for Survival (69–86) and Almost Terminal Decline, 1870–1906 (87–98) (e-book numbering less 20 front pages)
+borneo-north	king1993	29–30	cited	Southeast Asia: A Historical Encyclopedia: the Iban at the start of James Brooke's rule	Ooi, Southeast Asia: A Historical Encyclopedia, 2004, p. 403
 borobudur	degroot2009	122	seen	Read in the open-access edition
 borobudur	sen2003	107, 220	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed; the Nalanda endowment of Balaputradeva, not Borobudur itself
+borobudur	miksic2017	228–355	chapter	Chapter range from the publisher's contents: Early Classic, 600 to 900 CE (e-book numbering less 22 front pages)
 british-malaya	turnbull1989	137–138, 154, 184	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+british-malaya	andaya2001	157–158, 186, 200–201	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Pangkor 1874; Federated Malay States (in being July 1896); 1909 treaty
+british-malaya	harper1999	13–54	chapter	Chapter range from the publisher's contents: On the Ruins of Melaka Fort
+british-malaya	winichakul1994	62–112	chapter	Chapter range from the publisher's contents: three chapters, Boundary (62–80), Sovereignty (81–94) and Margin (95–112)
 british-straits	carey2007	281, 283, 285	seen	Found by searching inside the open-access edition (OAPEN); printed page number confirmed; second edition, 2008; the British conquest of Java in 1811
+british-straits	andaya2001	114–115, 126	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Singapore 1819, Penang 1786, joined with Melaka in 1826
+british-straits	tarling1962	91–93	cited	Britain, the Brookes and Brunei, by the same author, note 104: the founding of Singapore in 1819	Tarling, Britain, the Brookes and Brunei, 1971, p. 27
 brunei-1984	turnbull1989	284, 295	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+brunei-1984	saunders2002	177–193	chapter	Chapter range from the publisher's contents: Reluctant Independence, 1967–1984 (e-book numbering less 20 front pages)
 brunei-port	reid1993	70	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed; size of the town in the Magellan expedition's estimate
+brunei-port	saunders2002	35–48	chapter	Chapter range from the publisher's contents: The Early Muslim Sultanate to c. 1550 (e-book numbering less 20 front pages)
 buddhism-routes	coedes1968	54, 149–150	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 buddhism-routes	lieberman2003	89, 91, 212, 358	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 buddhism-routes	sen2003	107–108, 160, 176	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 buddhism-routes	takakusu1896	10–11	seen	Found in the full text of the public-domain scan
 champa	coedes1968	43, 48–49, 239	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+champa	hall2011	67–102	chapter	Chapter range from the publisher's contents: Competition on the East Coast of the Mainland: Early Champa and Vietnam
+champa	thurgood1999	251	cited	Acehnese and the Aceh-Chamic language family, doi 10.15144/PL-569.211: the move of Acehnese speakers from Champa	Sidwell, Acehnese and the Aceh-Chamic Language Family, 2005, p. 228
 chola	kulke2009	1–19, 61–90	chapter	Chapter range from the publisher's contents: chapters 1, 3 and 4 on the 1025 expedition
+chola	hall2011	211–252	chapter	Chapter range from the publisher's contents: Transitions in the Southeast Asian Mainland Commercial Realm, ca. 900–1500
 cultivation	fasseur1992	26–55	chapter	Chapter range from the publisher's contents: The Cultivation System
 cultivation	ricklefs2008	144–150	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+cultivation	elson1994	42, 102, 230–232	cited	The Demographic Effects of Colonialism, Journal of Economic History 82(1), doi 10.1017/S0022050721000577	De Zwart et al., The Demographic Effects of Colonialism, 2022, pp. 212, 226, 234
 deli	breman1989	13, 39	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 deli	stoler1985	15–16, 28	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 demak	reid1993	63, 212	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 demak	ricklefs2008	38–40	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 dongson	bellwood2007	272, 277–279, 281	seen	Found by searching inside the open-access edition (OAPEN); printed page number confirmed
+dongson	calo2009	84, 111–117	cited	Bijdragen tot de Taal-, Land- en Volkenkunde 172: the drums in the eastern archipelago	L. Y. Andaya, The Social Value of Elephant Tusks and Bronze Drums, 2016, p. 79
+dongson	higham2014	207–211	cited	Handbook of Ancient Afro-Eurasian Economies, vol. 3: Dong Son culture. The passage is about burials and farming, not the drum trade itself	von Reden, Handbook of Ancient Afro-Eurasian Economies, vol. 3, 2023, p. 299
+dutch-formosa	andrade2008	20	cited	The Troubled Empire, note 27: Chinese settlement grew under Dutch rule	Brook, The Troubled Empire, 2010, pp. 228, 293
 first-sahul	bellwood2017	86–130	chapter	Chapter range from the publisher's contents: The Biological History of Homo sapiens in Island Southeast Asia
 freeport	kirksey2012	11–12	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed; the mine's start. The 1967 contract is in the other source
 freeport	leith2003	58–84	chapter	Chapter range from the publisher's contents: Freeport and Jakarta
 french-indochina	tarling1992	vol. 2, 1–78	chapter	Chapter range from the publisher's contents
 funan	coedes1968	17, 37	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 funan	manguin2004	290–292	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+funan	miksic2017	147–227	chapter	Chapter range from the publisher's contents: Protoclassic, 1 to 600 CE (e-book numbering less 22 front pages)
 giyanti	ricklefs2008	120	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 gowa-islam	pelras1996	135–137	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+gowa-islam	cummings2002	17–34	chapter	Chapter range from the publisher's contents: Early Modern Makassar and Its Contexts
+hoabinhian	endicott2016	101–122	chapter	Chapter range from the publisher's contents: the chapter by Alan Fix on the Orang Asli as a relict population
 indianisation-debate	coedes1968	19, 29	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 indianisation-debate	manguin2004	293	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 indianisation-debate	pollock2006	115–161	chapter	Chapter range from the publisher's contents: The World Conquest and Regime of the Cosmopolitan Style
@@ -57,6 +93,7 @@ killings-1965	li2007	8, 24, 53	seen	Found by searching inside the Internet Archi
 killings-1965	robinson2018	118–176	chapter	Chapter range from the publisher's contents: Mass Killing, and The Army's Role
 kongsi	heidhues2003	47–126	chapter	Chapter range from the publisher's contents: two chapters, to the First Kongsi War (47–84) and to the End of the Kongsis (85–126)
 kutai	coedes1968	18, 52	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+kutai	hall2011	103–134	chapter	Chapter range from the publisher's contents: The Foundations of Indonesian Polity: Srivijaya and Java to the Early Tenth Century
 language-map	bellwood2007	104–105, 124–126	seen	Found by searching inside the open-access edition (OAPEN); printed page number confirmed
 lapita	kirch2017	74–106	chapter	Chapter range from the publisher's contents: Lapita and the Austronesian Expansion
 liang-bua	bellwood2017	34–85	chapter	Chapter range from the publisher's contents: Homo erectus and Homo floresiensis
@@ -65,28 +102,52 @@ magellan	phelan1959	16	seen	Found by searching inside the Internet Archive libra
 mainland-independence	harper1999	357–382	chapter	Chapter range from the publisher's contents
 mainland-independence	tarling1992	vol. 2, 325–386	chapter	Chapter range from the publisher's contents
 majapahit	ricklefs2008	5, 19–21	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+majapahit	miksic2017	445–512	chapter	Chapter range from the publisher's contents: Late Classic, 1200 to 1400 CE (e-book numbering less 22 front pages)
+majapahit	robson1995	25–96	chapter	Chapter range from the publisher's contents: the translation. The dependencies are listed in cantos 13 and 14
 makassar	reid1993	82, 129, 149	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+makassar	cummings2002	17–34	chapter	Chapter range from the publisher's contents: Early Modern Makassar and Its Contexts
+makassar	andaya2015	182–235	chapter	Chapter range from the publisher's contents: Expanding Global Links and Their Impact on Southeast Asia, 1600–1690s
 makassar-war	andaya2015	213–214, 234, 252	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 makassar-war	pelras1996	142–143	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+makassar-war	cummings2002	17–34	chapter	Chapter range from the publisher's contents: Early Modern Makassar and Its Contexts
 malay-homeland	adelaar2005	17–18, 20	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 malay-homeland	andaya2008	61, 77, 82	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 malayan-emergency	harper1999	149–194	chapter	Chapter range from the publisher's contents
+malayan-emergency	leary1995	42–71	cited	Time in the Shadows: the resettlement of Orang Asli	Khalili, Time in the Shadows, 2013, p. 276
+malayan-emergency	nicholas2000	80–83	chapter	Contents list of the open-access copy at coac.org.my: The Emergency (from 80) and The Aboriginal Peoples Act (82–83). Roseman 2000, p. 31, also cites 78–82 for the resettlement
 malayan-tin	turnbull1989	133–134, 137–138	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+malayan-tin	andaya2001	153, 158, 214	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Larut tin and the Chinese factions; Larut 1848 and Kinta 1880 fields
+malayan-tin	wong1965	26–28, 92, 94	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 malaysia-1963	mackie1974	3, 117, 174, 181	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+malaysia-1963	andaya2001	286–288	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Konfrontasi, 16 September 1963, Singapore leaves 9 August 1965
+malaysia-1963	saunders2002	157–176	chapter	Chapter range from the publisher's contents: Rebellion, Malaysia, and Abdication, 1959–1967 (e-book numbering less 20 front pages)
 marco-polo	ricklefs2008	4	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+marco-polo	reid2015	57–73	chapter	Chapter range from the publisher's contents: Trade and Its Networks
 mataram-islam	lieberman2009	763–894	chapter	Chapter range from the publisher's contents
 mataram-islam	reid1993	42, 73	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 mataram-islam	ricklefs2008	46–50	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+melaka	andaya2001	35, 42, 52–54	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Paramesvara from Palembang founds Melaka; emporium; trade and conversion to Islam
+melaka	miksic2013	145–208	chapter	Chapter range from the publisher's contents: Singapore’s Ancient History, 1299–1604, which covers the founder of Melaka
+melaka	cortesao1944	vol. 2, 231–238, 269	seen	Found in the McGill University Library scan on the Internet Archive; printed page number confirmed
+monsoon	hall2011	1–36	chapter	Chapter range from the publisher's contents: Trade and Statecraft in Early Southeast Asia
+monsoon	wolters1967	55–58	cited	Hall, Maritime Trade and State Development in Early Southeast Asia, note 46: Ko-ying, the trading centre near the Sunda Strait	Hall, Maritime Trade and State Development, 1985, pp. 21, 267
 muara-jambi	miksic2004	248	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+muara-jambi	miksic2017	356–444	chapter	Chapter range from the publisher's contents: The Middle Classic, 900 to 1200 CE (e-book numbering less 22 front pages)
 national-awakening	anderson1983	120–122	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed (1983 edition)
 national-awakening	elson2008	1–4, 45, 64–65, 69	index	Taken from the book's own index
 national-awakening	ricklefs2008	183, 197–200, 209, 214, 222	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+new-guinea	drooglever2009	12–34	cited	Given as the overview of the Dutch administration in New Guinea	Warnk, in Southeast Asian Transformations, 2020, p. 280
 new-guinea	ricklefs2008	168–169	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed; Fort Du Bus, 1828, and the Dutch occupation from 1898. The 1884 partition is not on these pages
 new-order-forest	li2007	58, 98–99, 102	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 oil-borneo	ricklefs2008	178, 184–185	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+oil-borneo	saunders2002	101–136	chapter	Chapter range from the publisher's contents: Brunei Preserved: The Residency to 1941 (e-book numbering less 20 front pages)
+orang-asli-land	endicott2016	423–446	chapter	Chapter range from the publisher's contents: the chapter by Yogeswaran Subramaniam on land rights and the courts
+orang-asli-land	nicholas2000	107–186	chapter	Contents list of the open-access copy at coac.org.my: chapters 6 and 7, Controlling a People, Controlling Resources (from 107) and The Contest for Resources (from 147)
 orang-rimba-now	sager2008	13–15, 17	seen	Found in the text of the open-access thesis, between its printed page numbers
 out-of-taiwan	bellwood2017	181–266	chapter	Chapter range from the publisher's contents: two chapters, Austronesian languages (181–217) and Neolithic Taiwan and Philippines (218–266)
+out-of-taiwan	solheim2006	60, 90–92	cited	New Perspectives in Southeast Asian and Pacific Prehistory (Terra Australis 45): the term Nusantao (60) and a homeland in the northern Moluccas (90–92)	Piper et al., New Perspectives in Southeast Asian and Pacific Prehistory, 2017, pp. 80, 335
 padri	ricklefs2008	172–174	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+padri	dobbin1983	117–224	chapter	Chapter range from the publisher's contents: three chapters on the Padri: 117–160, 161–192 and 193–224 (e-book numbering less 16 front pages)
 palm-oil	li2021	29–58, 158–184	chapter	Chapter range from the publisher's contents: Establishing Plantations, and Corporate Presence
 papua-slaves	andaya1993	99–105, 109	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 pasai	laffan2011	3–24	chapter	Chapter range from the publisher's contents: Remembering Islamization, 1300–1750
@@ -97,11 +158,17 @@ philippines-us	ileto1979	75, 115	seen	Found by searching inside the Internet Arc
 philippines-us	tarling1992	vol. 2, 197–248	chapter	Chapter range from the publisher's contents
 portuguese-maluku	andaya1993	117, 131–133	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 portuguese-maluku	hagerdal2012	133–198, 393–416	chapter	Chapter range from the open-access edition
+portuguese-maluku	subrahmanyam1993	135–136, 208–210	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. fort at Ternate (he gives 1521), Hairun killed 1570; Solor and Timor sandalwood
 portuguese-melaka	reid1993	41, 146	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+portuguese-melaka	andaya2001	58, 60	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Albuquerque takes Melaka, 10 August 1511
+portuguese-melaka	subrahmanyam1993	70, 72	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Albuquerque, August 1511
+portuguese-melaka	cortesao1944	vol. 2, 278–281	seen	Found in the McGill University Library scan on the Internet Archive; printed page number confirmed
 prambanan	degroot2009	122, 125–150	chapter	Chapter range from the open-access edition
 prambanan	ricklefs2008	44	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+prambanan	miksic2017	228–355	chapter	Chapter range from the publisher's contents: Early Classic, 600 to 900 CE (e-book numbering less 22 front pages)
 proclamation	kahin1952	135	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed; the days before the proclamation
 proclamation	ricklefs2008	247, 261, 267–269	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+proclamation	reid1974	27–28	cited	Britain, Southeast Asia and the Onset of the Cold War: the proclamation of 17 August 1945	Tarling, Britain, Southeast Asia and the Onset of the Cold War, 1998, pp. 87, 423
 reformasi	henley2007	14	seen	Found in the text of the PDF in Ejak's library
 reformasi	schulte2010	12–13, 18–19	seen	Found by searching inside the open-access edition (OAPEN); printed page number confirmed
 roman-indirect	bellina2004	71–72	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
@@ -111,45 +178,54 @@ romusha	sato1994	154–160	seen	Found by searching inside the Internet Archive l
 siam	baker2009	45, 59–64	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 siam	winichakul1994	62–139	chapter	Chapter range from the publisher's contents: Boundary to Geo-Body, chapters 3 to 7
 spain-manila	phelan1959	8, 11–14, 42	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+spain-manila	andrade2008	81	cited	Reviews in History, review 864: the Spanish on northern Taiwan as a defence of the Philippines	Gerritsen, Reviews in History 864, 2010
 srivijaya	manguin2004	304–305	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 srivijaya	takakusu1896	xxxiv, xl–xlii	seen	Found in the full text of the public-domain scan; translator's introduction
+srivijaya	miksic2017	228–355	chapter	Chapter range from the publisher's contents: Early Classic, 600 to 900 CE (e-book numbering less 22 front pages)
+srivijaya	wolters1967	229–253	cited	Hall, Maritime Trade and State Development in Early Southeast Asia, note 57: the rise and expansion of Srivijaya in the 7th century	Hall, Maritime Trade and State Development, 1985, p. 287
 sulu-zone	warren2002	56, 406, 413–414	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+sulu-zone	warren1981	147–156, 165–181, 208–211	cited	A World of Water (Boomgaard, ed.), by the same author: Iranun raids (147–156, 165–181) and the number of captives taken to Sulu (208–211)	Warren, in A World of Water, 2007, pp. 132–133
 sumba-pacification	hoskins1993	124–125, 128, 315–317	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 sumba-pacification	vel2008	31–32	seen	Found in the text of the open-access edition
+sumba-pacification	needham1983	24, 28	cited	The Play of Time: the horse trade at Waingapu from 1843 and the first Dutch steps against the Endenese. On the time before the campaigns, not the campaigns	Hoskins, The Play of Time, 1993, pp. 45–46
 sumba-slaves	hoskins1993	48	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 sumba-slaves	keane1997	29–64	chapter	Chapter range from the publisher's contents: Geography, History, and Sociality
+sumba-slaves	needham1983	20–21, 26, 32–33, 38–39	cited	Power in Performance and The Play of Time: raids of the 1750s, Makassarese fleets, the report of 1855 and the raids overland to East Sumba	Kuipers, Power in Performance, 1990, pp. 17–18, and Hoskins, The Play of Time, 1993, pp. 42–46
 sundaland	bellwood2017	11–33	chapter	Chapter range from the publisher's contents: Island Southeast Asia as a Canvas for Human Migration
 suriname	hoefte1998	3	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 tamil-malaya	kaur2004	66–67	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+tamil-malaya	harper1999	13–54	chapter	Chapter range from the publisher's contents: On the Ruins of Melaka Fort
+tamil-malaya	sandhu1969	81, 101, 306–309	cited	Journal of Agrarian Change 14(2), doi 10.1111/joac.12061	Kaur, Plantation Systems, Labour Regimes and the State in Malaysia, 2014, pp. 196–198
 tarumanagara	coedes1968	53–54	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+tarumanagara	hall2011	103–134	chapter	Chapter range from the publisher's contents: The Foundations of Indonesian Polity: Srivijaya and Java to the Early Tenth Century
 ternate	andaya1993	2, 57	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 timor	ricklefs2008	342–343, 385–387	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed; the CAVR death estimate is not on these pages
+timor	cavr2005	part 6, 3	seen	Read in the open-access report, Part 6 (Profile of Human Rights Violations), paragraph 8: 102,800 deaths, plus or minus 12,000
 transmigrasi	hardjono1977	16–18, 20	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 transmigrasi	li2007	79, 81–84	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed; index checked
 treaty-1824	ricklefs2008	174, 179	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+treaty-1824	andaya2001	117, 125–127	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. section on the treaty of 1824 and the division of the Malay world
+treaty-1824	tarling1962	155	cited	The Fall of Imperial Britain in South-East Asia, by the same author: Canning on the treaty	Tarling, The Fall of Imperial Britain in South-East Asia, 1993, pp. 28, 56
 trepang	macknight2013	21–23, 26	seen	Found in the text of the open-access chapter, between its printed page numbers; dates the start to about 1780
+trepang	broome2002	15, 124	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Macassan trepang fishermen in Arnhem Land, "since the eighteenth century"
+trepang	macknight1976	97, 122–126	cited	The view from Marege', Aboriginal History 35, by the same author: the start of the industry (97; he then put it between about 1650 and 1750) and its prohibition in 1906 (122–126)	Macknight, The View from Marege', 2011, pp. 126, 133
 voc	boxer1965	22–24, 97–99	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
 voc	ricklefs2008	29–31	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+voc	gaastra2003	17	cited	The Sea and Civilization: the 65 ships sent by rival companies before the VOC	Paine, The Sea and Civilization, 2013, p. 644
 voc-end	ricklefs2008	134, 139, 144	seen	Found by searching inside the Internet Archive library copy; printed page number confirmed
+voc-end	gaastra2003	167–168	cited	The Dutch East India Company's Tea Trade with China: the VOC's debts and its dependence on the state after the war of 1780–84	Liu, The Dutch East India Company's Tea Trade with China, 2007, pp. 150, 175
 west-papua	chauvel2005	27–35	seen	Read in the open-access edition: New York Agreement (27–31) and Act of Free Choice (31–35)
+west-papua	drooglever2009	758	cited	Freedom in Entangled Worlds, note 21: the judgement on the Act of Free Choice. Kirksey lists the 2010 printing	Kirksey, Freedom in Entangled Worlds, 2012, pp. 36, 245
+zhenghe	reid2015	57–73	chapter	Chapter range from the publisher's contents: Trade and Its Networks
+amboyna	tarling1962		query	The book covers 1780–1824; the card is about 1623 and 1667. Check that it is the right source
 banda	andaya1993		query	The 1621 conquest was not found by searching this book
 banda	loth1995		query	Whole article 13–35. The repository record appears to say 18th century in the title; check title and link
 deli	kaur2004		query	Deli appears only once in this book, on p. 88, as a port shipping tobacco; check whether it supports the card
 mifee	li2021		query	The book is about West Kalimantan; check whether it supports a card on Merauke
 muara-jambi	manguin2004		query	Muara Jambi was not found in this chapter. The same volume treats it in Miksic’s chapter, p. 248 (added as miksic2004)
+new-guinea	chauvel2005		query	Pages 1–43 of the open edition do not mention 1828, 1848, 1884 or the 141st meridian. The rest was not searched
 orang-rimba-now	li2021		query	The book is about West Kalimantan; check whether it supports a card on Jambi
+padri	kahn1993		query	No chapter is on the Padri War; the book is about the late 19th and early 20th centuries. Images of Tradition (149–186) may be what was meant, for the adat formula
 palm-oil	li2014		query	The book is about cacao in the Lauje highlands of Sulawesi, not oil palm
+sulawesi-slaves	cummings2002		query	The book is about writing and history in Makassar; no chapter is on the slave trade
 timor	hagerdal2012		query	The book covers about 1600–1800, but the card is about 1975–2002
-melaka	andaya2001	35, 42, 52–54	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Paramesvara from Palembang founds Melaka; emporium; trade and conversion to Islam
-portuguese-melaka	andaya2001	58, 60	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Albuquerque takes Melaka, 10 August 1511
-british-straits	andaya2001	114–115, 126	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Singapore 1819, Penang 1786, joined with Melaka in 1826
-treaty-1824	andaya2001	117, 125–127	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. section on the treaty of 1824 and the division of the Malay world
-british-malaya	andaya2001	157–158, 186, 200–201	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Pangkor 1874; Federated Malay States (in being July 1896); 1909 treaty
-malayan-tin	andaya2001	153, 158, 214	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Larut tin and the Chinese factions; Larut 1848 and Kinta 1880 fields
-malaysia-1963	andaya2001	286–288	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Konfrontasi, 16 September 1963, Singapore leaves 9 August 1965
-trepang	broome2002	15, 124	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Macassan trepang fishermen in Arnhem Land, "since the eighteenth century"
-australia-1788	broome2002	26, 31, 62	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. First Fleet 26 January 1788; epidemic of 1789
-bali-puputan	vickers2012	58–60	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. the puputans of 1906 and 1908
-bali-tourism	vickers2012	130–132, 139, 252, 266–268	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. KPM brochures from 1914; mass tourism; Cultural Tourism in the 1970s
-portuguese-melaka	subrahmanyam1993	70, 72	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. Albuquerque, August 1511
-portuguese-maluku	subrahmanyam1993	135–136, 208–210	seen	Found by searching inside the Internet Archive library copy of this edition; printed page number confirmed. fort at Ternate (he gives 1521), Hairun killed 1570; Solor and Timor sandalwood

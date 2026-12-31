@@ -52,10 +52,15 @@
     "pages": "1–10"
    },
    {
-    "id": "wolters1967"
+    "id": "wolters1967",
+    "pages": "55–58",
+    "check": "cited",
+    "via": "Hall, Maritime Trade and State Development, 1985, pp. 21, 267"
    },
    {
-    "id": "hall2011"
+    "id": "hall2011",
+    "pages": "1–36",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -188,7 +193,9 @@
     "id": "benjamin2002"
    },
    {
-    "id": "endicott2016"
+    "id": "endicott2016",
+    "pages": "101–122",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -341,7 +348,10 @@
     "id": "hill2007"
    },
    {
-    "id": "solheim2006"
+    "id": "solheim2006",
+    "pages": "60, 90–92",
+    "check": "cited",
+    "via": "Piper et al., New Perspectives in Southeast Asian and Pacific Prehistory, 2017, pp. 80, 335"
    }
   ],
   "q": [
@@ -531,10 +541,16 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "calo2009"
+    "id": "calo2009",
+    "pages": "84, 111–117",
+    "check": "cited",
+    "via": "L. Y. Andaya, The Social Value of Elephant Tusks and Bronze Drums, 2016, p. 79"
    },
    {
-    "id": "higham2014"
+    "id": "higham2014",
+    "pages": "207–211",
+    "check": "cited",
+    "via": "von Reden, Handbook of Ancient Afro-Eurasian Economies, vol. 3, 2023, p. 299"
    },
    {
     "id": "bellwood2007",
@@ -572,7 +588,9 @@
     "check": "seen"
    },
    {
-    "id": "hall2011"
+    "id": "hall2011",
+    "pages": "37–66",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -650,7 +668,9 @@
     "check": "seen"
    },
    {
-    "id": "miksic2017"
+    "id": "miksic2017",
+    "pages": "147–227",
+    "check": "chapter"
    },
    {
     "id": "coedes1968",
@@ -687,7 +707,9 @@
     "check": "seen"
    },
    {
-    "id": "hall2011"
+    "id": "hall2011",
+    "pages": "103–134",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -717,7 +739,9 @@
     "check": "seen"
    },
    {
-    "id": "hall2011"
+    "id": "hall2011",
+    "pages": "103–134",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -749,7 +773,9 @@
     "check": "chapter"
    },
    {
-    "id": "miksic2017"
+    "id": "miksic2017",
+    "pages": "228–355",
+    "check": "chapter"
    },
    {
     "id": "ricklefs2008",
@@ -781,7 +807,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "thurgood1999"
+    "id": "thurgood1999",
+    "pages": "251",
+    "check": "cited",
+    "via": "Sidwell, Acehnese and the Aceh-Chamic Language Family, 2005, p. 228"
    },
    {
     "id": "coedes1968",
@@ -789,7 +818,9 @@
     "check": "seen"
    },
    {
-    "id": "hall2011"
+    "id": "hall2011",
+    "pages": "67–102",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -823,7 +854,9 @@
     "id": "evans2007"
    },
    {
-    "id": "miksic2017"
+    "id": "miksic2017",
+    "pages": "356–444",
+    "check": "chapter"
    },
    {
     "id": "coedes1968",
@@ -859,7 +892,9 @@
     "check": "chapter"
    },
    {
-    "id": "hall2011"
+    "id": "hall2011",
+    "pages": "211–252",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -887,7 +922,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "robson1995"
+    "id": "robson1995",
+    "pages": "25–96",
+    "check": "chapter"
    },
    {
     "id": "ricklefs2008",
@@ -895,7 +932,9 @@
     "check": "seen"
    },
    {
-    "id": "miksic2017"
+    "id": "miksic2017",
+    "pages": "445–512",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -969,7 +1008,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "wolters1967"
+    "id": "wolters1967",
+    "pages": "229–253",
+    "check": "cited",
+    "via": "Hall, Maritime Trade and State Development, 1985, p. 287"
    },
    {
     "id": "takakusu1896",
@@ -982,7 +1024,9 @@
     "check": "seen"
    },
    {
-    "id": "miksic2017"
+    "id": "miksic2017",
+    "pages": "228–355",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -1018,7 +1062,9 @@
     "check": "seen"
    },
    {
-    "id": "miksic2017"
+    "id": "miksic2017",
+    "pages": "356–444",
+    "check": "chapter"
    },
    {
     "id": "manguin2004",
@@ -1051,7 +1097,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "miksic2017"
+    "id": "miksic2017",
+    "pages": "228–355",
+    "check": "chapter"
    },
    {
     "id": "degroot2009",
@@ -1093,7 +1141,9 @@
     "check": "chapter"
    },
    {
-    "id": "miksic2017"
+    "id": "miksic2017",
+    "pages": "356–444",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -1156,10 +1206,16 @@
     "id": "vink2003"
    },
    {
-    "id": "raben1996"
+    "id": "raben1996",
+    "pages": "91, 114, 121, 125",
+    "check": "cited",
+    "via": "Raben, Cities and the Slave Trade, 2008, pp. 125–127, 131"
    },
    {
-    "id": "bosma2008"
+    "id": "bosma2008",
+    "pages": "50",
+    "check": "cited",
+    "via": "Peša and Gewald, Magnifying Perspectives, 2017, p. 90"
    }
   ],
   "q": [
@@ -1226,7 +1282,8 @@
     "id": "sutherland1983"
    },
    {
-    "id": "cummings2002"
+    "id": "cummings2002",
+    "check": "query"
    }
   ],
   "q": [
@@ -1256,7 +1313,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "needham1983"
+    "id": "needham1983",
+    "pages": "20–21, 26, 32–33, 38–39",
+    "check": "cited",
+    "via": "Kuipers, Power in Performance, 1990, pp. 17–18, and Hoskins, The Play of Time, 1993, pp. 42–46"
    },
    {
     "id": "hoskins1993",
@@ -1298,7 +1358,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "warren1981"
+    "id": "warren1981",
+    "pages": "147–156, 165–181, 208–211",
+    "check": "cited",
+    "via": "Warren, in A World of Water, 2007, pp. 132–133"
    },
    {
     "id": "warren2002",
@@ -1367,7 +1430,9 @@
   "certainty": "estimate",
   "sources": [
    {
-    "id": "cortesao1944"
+    "id": "cortesao1944",
+    "pages": "vol. 2, 231–238, 269",
+    "check": "seen"
    },
    {
     "id": "reid1993",
@@ -1382,7 +1447,9 @@
     "id": "wade2005"
    },
    {
-    "id": "miksic2013"
+    "id": "miksic2013",
+    "pages": "145–208",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -1447,7 +1514,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "reid2005"
+    "id": "reid2005",
+    "pages": "94–111",
+    "check": "chapter"
    },
    {
     "id": "reid1993",
@@ -1520,10 +1589,14 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "cummings2002"
+    "id": "cummings2002",
+    "pages": "17–34",
+    "check": "chapter"
    },
    {
-    "id": "andaya2015"
+    "id": "andaya2015",
+    "pages": "182–235",
+    "check": "chapter"
    },
    {
     "id": "reid1993",
@@ -1587,7 +1660,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "saunders2002"
+    "id": "saunders2002",
+    "pages": "35–48",
+    "check": "chapter"
    },
    {
     "id": "reid1993",
@@ -1728,7 +1803,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "cummings2002"
+    "id": "cummings2002",
+    "pages": "17–34",
+    "check": "chapter"
    },
    {
     "id": "pelras1996",
@@ -1764,7 +1841,9 @@
     "id": "wade2005"
    },
    {
-    "id": "reid2015"
+    "id": "reid2015",
+    "pages": "57–73",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -1830,7 +1909,9 @@
     "check": "seen"
    },
    {
-    "id": "reid2015"
+    "id": "reid2015",
+    "pages": "57–73",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -1860,7 +1941,9 @@
     "check": "seen"
    },
    {
-    "id": "cortesao1944"
+    "id": "cortesao1944",
+    "pages": "vol. 2, 278–281",
+    "check": "seen"
    },
    {
     "id": "reid1993",
@@ -1984,7 +2067,10 @@
     "id": "flynn1995"
    },
    {
-    "id": "andrade2008"
+    "id": "andrade2008",
+    "pages": "81",
+    "check": "cited",
+    "via": "Gerritsen, Reviews in History 864, 2010"
    }
   ],
   "q": [
@@ -2015,7 +2101,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "gaastra2003"
+    "id": "gaastra2003",
+    "pages": "17",
+    "check": "cited",
+    "via": "Paine, The Sea and Civilization, 2013, p. 644"
    },
    {
     "id": "boxer1965",
@@ -2057,10 +2146,16 @@
     "check": "seen"
    },
    {
-    "id": "raben1996"
+    "id": "raben1996",
+    "pages": "306–332",
+    "check": "cited",
+    "via": "Raben, Cities and the Slave Trade, 2008, p. 123"
    },
    {
-    "id": "bosma2008"
+    "id": "bosma2008",
+    "pages": "36–37",
+    "check": "cited",
+    "via": "Peša and Gewald, Magnifying Perspectives, 2017, p. 90"
    }
   ],
   "q": [
@@ -2096,7 +2191,10 @@
     "check": "query"
    },
    {
-    "id": "kaartinen2010"
+    "id": "kaartinen2010",
+    "pages": "112–116",
+    "check": "cited",
+    "via": "Fox, Austronesian Paths and Journeys, 2021, pp. 9–10"
    },
    {
     "id": "vink2003"
@@ -2135,7 +2233,8 @@
     "check": "seen"
    },
    {
-    "id": "tarling1962"
+    "id": "tarling1962",
+    "check": "query"
    },
    {
     "id": "andaya1993",
@@ -2165,7 +2264,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "andrade2008"
+    "id": "andrade2008",
+    "pages": "20",
+    "check": "cited",
+    "via": "Brook, The Troubled Empire, 2010, pp. 228, 293"
    }
   ],
   "q": [
@@ -2198,7 +2300,9 @@
     "check": "seen"
    },
    {
-    "id": "cummings2002"
+    "id": "cummings2002",
+    "pages": "17–34",
+    "check": "chapter"
    },
    {
     "id": "pelras1996",
@@ -2235,7 +2339,10 @@
   "certainty": "estimate",
   "sources": [
    {
-    "id": "macknight1976"
+    "id": "macknight1976",
+    "pages": "97, 122–126",
+    "check": "cited",
+    "via": "Macknight, The View from Marege', 2011, pp. 126, 133"
    },
    {
     "id": "broome2002",
@@ -2306,7 +2413,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "tarling1962"
+    "id": "tarling1962",
+    "pages": "91–93",
+    "check": "cited",
+    "via": "Tarling, Britain, the Brookes and Brunei, 1971, p. 27"
    },
    {
     "id": "andaya2001",
@@ -2344,7 +2454,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "gaastra2003"
+    "id": "gaastra2003",
+    "pages": "167–168",
+    "check": "cited",
+    "via": "Liu, The Dutch East India Company's Tea Trade with China, 2007, pp. 150, 175"
    },
    {
     "id": "ricklefs2008",
@@ -2374,7 +2487,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "tarling1962"
+    "id": "tarling1962",
+    "pages": "155",
+    "check": "cited",
+    "via": "Tarling, The Fall of Imperial Britain in South-East Asia, 1993, pp. 28, 56"
    },
    {
     "id": "andaya2001",
@@ -2411,10 +2527,13 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "dobbin1983"
+    "id": "dobbin1983",
+    "pages": "117–224",
+    "check": "chapter"
    },
    {
-    "id": "kahn1993"
+    "id": "kahn1993",
+    "check": "query"
    },
    {
     "id": "ricklefs2008",
@@ -2477,7 +2596,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "elson1994"
+    "id": "elson1994",
+    "pages": "42, 102, 230–232",
+    "check": "cited",
+    "via": "De Zwart et al., The Demographic Effects of Colonialism, 2022, pp. 212, 226, 234"
    },
    {
     "id": "fasseur1992",
@@ -2517,7 +2639,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "reid2005"
+    "id": "reid2005",
+    "pages": "335–354",
+    "check": "chapter"
    },
    {
     "id": "ricklefs2008",
@@ -2632,7 +2756,10 @@
     "check": "seen"
    },
    {
-    "id": "needham1983"
+    "id": "needham1983",
+    "pages": "24, 28",
+    "check": "cited",
+    "via": "Hoskins, The Play of Time, 1993, pp. 45–46"
    }
   ],
   "q": [
@@ -2667,10 +2794,14 @@
     "check": "seen"
    },
    {
-    "id": "harper1999"
+    "id": "harper1999",
+    "pages": "13–54",
+    "check": "chapter"
    },
    {
-    "id": "winichakul1994"
+    "id": "winichakul1994",
+    "pages": "62–112",
+    "check": "chapter"
    },
    {
     "id": "turnbull1989",
@@ -2703,10 +2834,15 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "saunders2002"
+    "id": "saunders2002",
+    "pages": "69–98",
+    "check": "chapter"
    },
    {
-    "id": "king1993"
+    "id": "king1993",
+    "pages": "29–30",
+    "check": "cited",
+    "via": "Ooi, Southeast Asia: A Historical Encyclopedia, 2004, p. 403"
    },
    {
     "id": "turnbull1989",
@@ -2863,10 +2999,14 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "chauvel2005"
+    "id": "chauvel2005",
+    "check": "query"
    },
    {
-    "id": "drooglever2009"
+    "id": "drooglever2009",
+    "pages": "12–34",
+    "check": "cited",
+    "via": "Warnk, in Southeast Asian Transformations, 2020, p. 280"
    },
    {
     "id": "ricklefs2008",
@@ -2975,7 +3115,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "sandhu1969"
+    "id": "sandhu1969",
+    "pages": "81, 101, 306–309",
+    "check": "cited",
+    "via": "Kaur, Plantation Systems, Labour Regimes and the State in Malaysia, 2014, pp. 196–198"
    },
    {
     "id": "kaur2004",
@@ -2983,7 +3126,9 @@
     "check": "seen"
    },
    {
-    "id": "harper1999"
+    "id": "harper1999",
+    "pages": "13–54",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -3010,7 +3155,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "heidhues1992"
+    "id": "heidhues1992",
+    "pages": "xiv–xv, 12, 54–61",
+    "check": "cited",
+    "via": "Van der Lijn, in Global China Pulse, 2026"
    },
    {
     "id": "ricklefs2008",
@@ -3073,7 +3221,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "wong1965"
+    "id": "wong1965",
+    "pages": "26–28, 92, 94",
+    "check": "seen"
    },
    {
     "id": "andaya2001",
@@ -3141,7 +3291,9 @@
     "check": "seen"
    },
    {
-    "id": "saunders2002"
+    "id": "saunders2002",
+    "pages": "101–136",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -3283,7 +3435,10 @@
     "check": "seen"
    },
    {
-    "id": "reid1974"
+    "id": "reid1974",
+    "pages": "27–28",
+    "check": "cited",
+    "via": "Tarling, Britain, Southeast Asia and the Onset of the Cold War, 1998, pp. 87, 423"
    },
    {
     "id": "ricklefs2008",
@@ -3345,7 +3500,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "leary1995"
+    "id": "leary1995",
+    "pages": "42–71",
+    "check": "cited",
+    "via": "Khalili, Time in the Shadows, 2013, p. 276"
    },
    {
     "id": "harper1999",
@@ -3353,7 +3511,9 @@
     "check": "chapter"
    },
    {
-    "id": "nicholas2000"
+    "id": "nicholas2000",
+    "pages": "80–83",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -3388,7 +3548,9 @@
     "check": "seen"
    },
    {
-    "id": "saunders2002"
+    "id": "saunders2002",
+    "pages": "157–176",
+    "check": "chapter"
    },
    {
     "id": "andaya2001",
@@ -3418,7 +3580,10 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "drooglever2009"
+    "id": "drooglever2009",
+    "pages": "758",
+    "check": "cited",
+    "via": "Kirksey, Freedom in Entangled Worlds, 2012, pp. 36, 245"
    },
    {
     "id": "chauvel2005",
@@ -3453,7 +3618,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "cavr2005"
+    "id": "cavr2005",
+    "pages": "part 6, 3",
+    "check": "seen"
    },
    {
     "id": "hagerdal2012",
@@ -3490,7 +3657,9 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "saunders2002"
+    "id": "saunders2002",
+    "pages": "177–193",
+    "check": "chapter"
    },
    {
     "id": "turnbull1989",
@@ -3642,7 +3811,9 @@
     "check": "chapter"
    },
    {
-    "id": "reid2015"
+    "id": "reid2015",
+    "pages": "413–422",
+    "check": "chapter"
    }
   ],
   "q": [
@@ -3777,7 +3948,9 @@
     "check": "seen"
    },
    {
-    "id": "burns2004"
+    "id": "burns2004",
+    "pages": "207–226, 253–263",
+    "check": "chapter"
    },
    {
     "id": "mk2012"
@@ -3881,10 +4054,14 @@
   "certainty": "established",
   "sources": [
    {
-    "id": "nicholas2000"
+    "id": "nicholas2000",
+    "pages": "107–186",
+    "check": "chapter"
    },
    {
-    "id": "endicott2016"
+    "id": "endicott2016",
+    "pages": "423–446",
+    "check": "chapter"
    }
   ],
   "q": [

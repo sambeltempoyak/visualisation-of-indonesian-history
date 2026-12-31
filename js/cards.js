@@ -45,10 +45,9 @@ const PAGE_CHECK = {
 };
 function pagesDom(ref, s) {
   if (ref.pages) {
-    const several = /[–,]/.test(ref.pages.replace(/^vol\. \d+, /, ''));
-    const [label, title] = PAGE_CHECK[ref.check] || [];
-    const text = ref.pages.startsWith('vol.') ? ref.pages.replace(/^(vol\. \d+, )/, several ? '$1pp. ' : '$1p. ') : `${several ? 'pp.' : 'p.'} ${ref.pages}`;
-    return el('span', { class: 'src-pages' }, ` ${text}`, label ? el('span', { class: 'src-check', title }, ` (${label})`) : null);
+    const [, part = '', nums] = ref.pages.match(/^((?:vol\.|part) \d+, )?(.*)$/);
+    const [label, title] = ref.check === 'cited' ? [`as cited in ${ref.via}`, 'This book could not be opened. The page is the one given for it by the author named here.'] : PAGE_CHECK[ref.check] || [];
+    return el('span', { class: 'src-pages' }, ` ${part}${/[–,]/.test(nums) ? 'pp.' : 'p.'} ${nums}`, label ? el('span', { class: 'src-check', title }, ` (${label})`) : null);
   }
   if (ref.check === 'query') return el('span', { class: 'src-check' }, ' This citation is being checked.');
   if (!s.pages && ['book', 'thesis', 'primary'].includes(s.type)) return el('span', { class: 'src-check' }, ' Page not given yet.');
